@@ -1,0 +1,2633 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性状生态学手册 · 中文精要与昆虫功能性状研究指南</title>
+<style>
+:root{
+  --ink:#1d211f; --ink-2:#4a5250; --ink-3:#7b8481;
+  --paper:#fdfcf9; --panel:#f5f3ec; --line:#e2e0d6;
+  --accent:#2f6b52; --accent-2:#8a6a3b; --code:#f6f5f0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:"Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,"Times New Roman",serif;
+  font-size:16.5px; line-height:1.95; letter-spacing:.01em;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{display:flex; align-items:flex-start; max-width:1520px; margin:0 auto;}
+.toc{
+  position:sticky; top:0; align-self:flex-start; flex:0 0 310px; height:100vh;
+  overflow-y:auto; padding:30px 18px 60px 26px; border-right:1px solid var(--line);
+  background:linear-gradient(180deg,#faf8f2,#fdfcf9 40%);
+  font-family:"Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:13.5px; line-height:1.65;
+}
+.toc-head{font-size:12px; letter-spacing:.22em; color:var(--ink-3); margin-bottom:14px;}
+.toc ul{list-style:none; margin:0; padding-left:0;}
+.toc ul ul{padding-left:11px; margin:3px 0 8px 3px; border-left:1px solid var(--line);}
+.toc ul ul ul{padding-left:10px; margin:2px 0 2px 2px; border-left:1px dotted var(--line);}
+.toc a{color:var(--ink-2); text-decoration:none; display:block; padding:2.5px 6px; border-radius:4px;}
+.toc a:hover{background:#eceade; color:var(--accent);}
+.toc .l1>a{font-weight:700; color:var(--ink); margin-top:8px; font-size:13.5px;}
+.toc .l2>a{color:var(--ink-2);}
+.toc .l3>a{color:var(--ink-3); font-size:12.5px;}
+main{flex:1 1 auto; min-width:0; padding:56px 64px 120px; max-width:920px; margin:0 auto;}
+h1,h2,h3,h4{font-family:"Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  line-height:1.45; color:#141715; scroll-margin-top:24px;}
+h1{font-size:30px; margin:70px 0 10px; padding-bottom:14px; border-bottom:2px solid var(--accent);}
+h1:first-of-type{margin-top:0;}
+h2{font-size:22.5px; margin:52px 0 16px; padding-left:14px; border-left:5px solid var(--accent);}
+h3{font-size:17.5px; margin:34px 0 10px; color:var(--accent);}
+p{margin:0 0 15px; text-align:justify;}
+strong{color:#0f1311;}
+em{font-style:normal; color:var(--accent-2);}
+ul,ol{margin:0 0 16px; padding-left:1.55em;}
+li{margin:5px 0;}
+.tw{overflow-x:auto; margin:20px 0 26px; border:1px solid var(--line); border-radius:6px; background:#fff;}
+table{border-collapse:collapse; width:100%; font-size:13.8px; line-height:1.72;
+  font-family:"Source Han Sans SC","PingFang SC","Microsoft YaHei",sans-serif;}
+th{background:var(--panel); text-align:left; font-weight:700; color:#20241f; padding:9px 12px;
+  border-bottom:2px solid var(--line);}
+td:first-child,th:first-child{min-width:6.6em;}
+td{padding:9px 12px; border-bottom:1px solid #eceae1; vertical-align:top; color:var(--ink-2);}
+tr:last-child td{border-bottom:none;}
+tbody tr:hover td{background:#fbfaf4;}
+blockquote{margin:22px 0; padding:14px 20px; background:#eef3ee; border-left:4px solid var(--accent);
+  border-radius:0 6px 6px 0; color:#2b3b32;}
+blockquote p{margin:0;}
+pre{background:var(--code); border:1px solid var(--line); border-radius:6px; padding:16px 18px;
+  overflow-x:auto; font-size:13.5px; line-height:1.65; margin:18px 0;}
+code{font-family:"JetBrains Mono",Consolas,"Courier New",monospace; font-size:.92em;}
+p code,li code,td code{background:#f1efe7; padding:1px 5px; border-radius:3px; color:#5c4b2e;}
+sub{font-size:.72em; vertical-align:-.28em;}
+pre code{background:none; padding:0; color:#2a2f2b;}
+hr{border:none; border-top:1px solid var(--line); margin:40px 0;}
+.cover{border:1px solid var(--line); background:linear-gradient(160deg,#f6f4ea,#fdfcf9 60%);
+  padding:44px 46px; border-radius:8px; margin-bottom:48px;}
+.cover .kicker{font-family:"Source Han Sans SC",sans-serif; font-size:12px; letter-spacing:.24em;
+  color:var(--accent); margin-bottom:16px;}
+.cover h1{border:none; margin:0 0 8px; font-size:34px; padding:0; line-height:1.3;}
+.cover .sub{font-size:17px; color:var(--ink-2); margin:0 0 22px;
+  font-family:"Source Han Sans SC",sans-serif;}
+.cover .meta{font-size:13.5px; color:var(--ink-3); line-height:2;
+  border-top:1px solid var(--line); padding-top:18px;}
+.cover .meta div{display:flex; align-items:baseline;}
+.cover .meta b{color:var(--ink-2); font-weight:600; flex:0 0 3.8em;}
+footer{margin-top:90px; padding-top:20px; border-top:1px solid var(--line);
+  font-size:12.5px; color:var(--ink-3); text-align:center; line-height:1.8;}
+@media (max-width:1080px){
+  .toc{display:none}
+  main{padding:32px 22px 80px}
+  body{font-size:16px}
+  .cover{padding:28px 24px}
+  .cover h1{font-size:26px}
+}
+@media print{
+  .toc{display:none}
+  body{background:#fff; font-size:11pt; line-height:1.7}
+  main{max-width:none; padding:0}
+  h1{margin-top:24px}
+  h2,h3{page-break-after:avoid}
+  .tw,pre,blockquote{page-break-inside:avoid}
+  a{color:inherit; text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="toc" id="toc"><div class="toc-head">目录</div>
+<ul><li class="l1"><a href="#s0-导读">导读</a>
+<ul>
+<li class="l2"><a href="#s1-书目信息">书目信息</a>
+</li>
+<li class="l2"><a href="#s2-这本书在学科版图中的位置">这本书在学科版图中的位置</a>
+</li>
+<li class="l2"><a href="#s3-全书逻辑主线">全书逻辑主线</a>
+</li>
+<li class="l2"><a href="#s4-阅读路径建议">阅读路径建议</a>
+</li>
+<li class="l2"><a href="#s5-关于本译本">关于本译本</a>
+</li>
+</ul>
+</li></ul>
+<ul><li class="l1"><a href="#s6-第一部分-全书梗概精要">第一部分 全书梗概精要</a>
+<ul>
+<li class="l2"><a href="#s7-第-1-章-总论">第 1 章 总论（General Introduction）</a>
+</li>
+<li class="l2"><a href="#s8-第-2-章-性状选择与标准化">第 2 章 性状选择与标准化（Trait Selection and Standardization）</a>
+</li>
+<li class="l2"><a href="#s9-第-3-章-差异的生态学-类群还是连续谱">第 3 章 差异的生态学：类群还是连续谱（The Ecology of Differences: Groups vs Continuum）</a>
+</li>
+<li class="l2"><a href="#s10-第-4-章-响应性状与过滤隐喻">第 4 章 响应性状与过滤隐喻（Response Traits and the Filtering Metaphor）</a>
+</li>
+<li class="l2"><a href="#s11-第-5-章-群落指标">第 5 章 群落指标（Community Metrics）</a>
+</li>
+<li class="l2"><a href="#s12-第-6-章-种内性状变异">第 6 章 种内性状变异（Intraspecific Trait Variability）</a>
+</li>
+<li class="l2"><a href="#s13-第-7-章-群落装配规则">第 7 章 群落装配规则（Community Assembly Rules）</a>
+</li>
+<li class="l2"><a href="#s14-第-8-章-性状与系统发育">第 8 章 性状与系统发育（Traits and Phylogenies）</a>
+</li>
+<li class="l2"><a href="#s15-第-9-章-性状对生态系统过程与服务的影响">第 9 章 性状对生态系统过程与服务的影响（Effects of Traits on Ecosystem Processes and Services）</a>
+</li>
+<li class="l2"><a href="#s16-第-10-章-跨营养级的响应与效应性状">第 10 章 跨营养级的响应与效应性状（Response and Effect Traits across Trophic Levels）</a>
+</li>
+<li class="l2"><a href="#s17-第-11-章-性状抽样策略">第 11 章 性状抽样策略（Trait Sampling Strategies）</a>
+</li>
+<li class="l2"><a href="#s18-第-12-章-应用性状生态学">第 12 章 应用性状生态学（Applied Trait-Based Ecology）</a>
+</li>
+</ul>
+</li></ul>
+<ul><li class="l1"><a href="#s19-第二部分-面向昆虫功能性状研究的迁移指南">第二部分 面向昆虫功能性状研究的迁移指南</a>
+<ul>
+<li class="l2"><a href="#s20-13-为什么昆虫不能直接套用植物性状体系">13 为什么昆虫不能直接套用植物性状体系</a>
+</li>
+<li class="l2"><a href="#s21-14-昆虫功能性状清单">14 昆虫功能性状清单（响应 / 效应双栏）</a>
+<ul>
+<li class="l3"><a href="#s22-14-1-体型与体况模块">14.1 体型与体况模块</a>
+<li class="l3"><a href="#s23-14-2-运动与扩散模块">14.2 运动与扩散模块</a>
+<li class="l3"><a href="#s24-14-3-生活史与物候模块">14.3 生活史与物候模块</a>
+<li class="l3"><a href="#s25-14-4-取食与营养模块">14.4 取食与营养模块（昆虫研究的重心）</a>
+<li class="l3"><a href="#s26-14-5-形态-防御与感觉模块">14.5 形态—防御与感觉模块</a>
+</ul>
+</li>
+<li class="l2"><a href="#s27-15-从-物种-性状-矩阵到群落指标-一条可执行流水线">15 从“物种 × 性状”矩阵到群落指标：一条可执行流水线</a>
+<ul>
+<li class="l3"><a href="#s28-步骤-1-先定角色-响应型-效应型-还是双型">步骤 1 先定角色：响应型、效应型，还是双型</a>
+<li class="l3"><a href="#s29-步骤-2-性状遴选-五个筛子">步骤 2 性状遴选：五个筛子</a>
+<li class="l3"><a href="#s30-步骤-3-标准化与缺失值">步骤 3 标准化与缺失值</a>
+<li class="l3"><a href="#s31-步骤-4-距离与聚类">步骤 4 距离与聚类</a>
+<li class="l3"><a href="#s32-步骤-5-群落加权均值与功能多样性">步骤 5 群落加权均值与功能多样性</a>
+<li class="l3"><a href="#s33-步骤-6-与环境-景观变量连接">步骤 6 与环境／景观变量连接</a>
+<li class="l3"><a href="#s34-步骤-7-报告清单">步骤 7 报告清单</a>
+</ul>
+</li>
+<li class="l2"><a href="#s35-16-三大应用场景">16 三大应用场景</a>
+<ul>
+<li class="l3"><a href="#s36-16-1-害虫-天敌系统与生物防治">16.1 害虫—天敌系统与生物防治</a>
+<li class="l3"><a href="#s37-16-2-传粉昆虫">16.2 传粉昆虫</a>
+<li class="l3"><a href="#s38-16-3-土壤昆虫与地表甲虫">16.3 土壤昆虫与地表甲虫</a>
+<li class="l3"><a href="#s39-16-4-水生底栖昆虫">16.4 水生底栖昆虫（水质监测）</a>
+</ul>
+</li>
+<li class="l2"><a href="#s40-17-种内变异与抽样设计-昆虫的特化问题">17 种内变异与抽样设计：昆虫的特化问题</a>
+</li>
+<li class="l2"><a href="#s41-18-常见陷阱清单">18 常见陷阱清单</a>
+</li>
+<li class="l2"><a href="#s42-19-资源-数据库-协议与文献线索">19 资源：数据库、协议与文献线索</a>
+</li>
+<li class="l2"><a href="#s43-20-一页速查-昆虫功能性状研究的实施流程">20 一页速查：昆虫功能性状研究的实施流程</a>
+</li>
+</ul>
+</li></ul>
+<ul><li class="l1"><a href="#s44-附录-A-术语中英对照">附录 A　术语中英对照</a>
+</li></ul>
+<ul><li class="l1"><a href="#s45-附录-B-核心指标与公式速查">附录 B　核心指标与公式速查</a>
+</li></ul>
+<ul><li class="l1"><a href="#s46-附录-C-书中提及的主要-R-工具索引">附录 C　书中提及的主要 R 工具索引</a>
+</li></ul>
+<ul><li class="l1"><a href="#s47-附-文献线索与核查说明">附：文献线索与核查说明</a>
+</li></ul>
+</nav>
+<main>
+
+<header class="cover">
+  <div class="kicker">TRAIT-BASED ECOLOGY · 中文精要</div>
+  <h1>性状生态学手册</h1>
+  <p class="sub">从理论到 R 工具 —— 全书精要 · 附昆虫功能性状研究迁移指南</p>
+  <div class="meta">
+    <div><b>原著</b>Handbook of Trait-Based Ecology: From Theory to R Tools</div>
+    <div><b>作者</b>F. de Bello、C. P. Carmona、A. T. C. Dias、L. Götzenberger、M. Moretti、M. P. Berg</div>
+    <div><b>出版</b>Cambridge University Press（2022 年在线版，正文 pp. 1–249，12 章）</div>
+    <div><b>本册</b>第一部分 12 章中文梗概精要 ｜ 第二部分 昆虫功能性状迁移指南（第 13–20 节）｜ 附录 A–C</div>
+  </div>
+</header>
+
+<h1 id="s0-导读">导读</h1>
+<h2 id="s1-书目信息">书目信息</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>书名</td>
+<td>Handbook of Trait-Based Ecology: From Theory to R Tools</td>
+</tr>
+<tr>
+<td>中文译名</td>
+<td>《性状生态学手册：从理论到 R 工具》</td>
+</tr>
+<tr>
+<td>作者</td>
+<td>Francesco de Bello、Carlos P. Carmona、André T. C. Dias、Lars Götzenberger、Marco Moretti、Matty P. Berg</td>
+</tr>
+<tr>
+<td>出版</td>
+<td>Cambridge University Press（本电子版为 2022 年 6 月在线版）</td>
+</tr>
+<tr>
+<td>篇幅</td>
+<td>12 章，正文 pp. 1–249，参考文献 pp. 250–291，索引 pp. 292–296</td>
+</tr>
+<tr>
+<td>配套资源</td>
+<td>“Trait-based ecology tools in R” R 材料（按章编号，如 R material Ch3），存于西班牙国家研究理事会（CSIC）数字仓储</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s2-这本书在学科版图中的位置">这本书在学科版图中的位置</h2>
+<p>性状生态学（trait-based ecology）经过二十年发展，已从“用功能群替代物种名”的朴素做法，演化为一套带明确因果假设、可计算、可跨类群比较的方法体系。已有的经典著作各有侧重：Garnier 等的《Plant Functional Diversity》（2016）是植物性状的理论集成；Shipley（2012）把植物性状与植被结构、生态系统功能用数学连接；Swenson（2014）首次系统整理了功能与系统发育多样性的 R 工具。</p>
+<p>本书的位置不同：它是一本<strong>教学手册</strong>，源于作者团队自 2009 年起在葡萄牙科英布拉大学开设的“Traits in Ecology”课程。因此它的组织方式不是按研究对象（植物／动物／微生物）分章，而是按<strong>研究流程</strong>分章：怎么选性状、怎么量化差异、怎么算群落指标、怎么处理变异、怎么连接过程、怎么设计抽样。这正是它能被迁移到昆虫研究上的原因——流程是通用的，对象是可替换的。</p>
+<p>还有一点常被忽略：六位作者中有三位以无脊椎动物为主要模式系统（Moretti 研究陆生无脊椎动物与土地利用、Berg 研究土壤动物群落装配、Dias 研究多营养级响应—效应框架）。全书虽以植物示例居多，但第 10 章（跨营养级的响应与效应性状）与第 12 章（应用性状生态学）的示例明显偏向昆虫与土壤动物。对昆虫研究者而言，这两章的价值高于植物读者的评价。</p>
+<h2 id="s3-全书逻辑主线">全书逻辑主线</h2>
+<p>十二可以分成四个板块，理解这条主线比记住任何单个指标都重要：</p>
+<pre><code>┌─ 概念地基 ────────────────────────────────┐
+│ 第1章 什么是功能性状、响应型与效应型          │
+│ 第2章 选哪些性状、怎么标准化、缺失怎么办       │
+└───────────────────────────────────────────┘
+                    ↓
+┌─ 量化“差异” ──────────────────────────────┐
+│ 第3章 从功能群到连续谱：距离、聚类            │
+│ 第4章 环境过滤：性状如何对应环境梯度          │
+│ 第5章 群落指标：CWM 与功能多样性              │
+└───────────────────────────────────────────┘
+                    ↓
+┌─ 变异与过程 ──────────────────────────────┐
+│ 第6章 种内变异：被长期忽略的一半方差          │
+│ 第7章 群落装配规则：竞争、零模型              │
+│ 第8章 系统发育：性状的进化约束                │
+│ 第9章 效应性状：性状如何驱动生态系统过程      │
+│ 第10章 跨营养级：把响应—效应框架扩展到食物网  │
+└───────────────────────────────────────────┘
+                    ↓
+┌─ 落地 ────────────────────────────────────┐
+│ 第11章 抽样策略：精度、梯度长度、成本         │
+│ 第12章 应用：生物监测、农业、城市、恢复       │
+└───────────────────────────────────────────┘
+</code></pre>
+<p>贯穿全书的三个反复出现的判断，值得先记住：</p>
+<ol>
+<li><strong>性状不是标签，是假设。</strong> 每一个被选入分析的性状，都隐含“它与某个功能过程有因果关系”的断言。第 1 章与第 10 章都在追问这个断言是否成立。</li>
+<li><strong>指标的选择会制造结论。</strong> 同一批数据，用 CWM 还是 FD、用多度加权还是生物量加权、用 Gower 还是欧氏距离，会得到不同甚至相反的生态学解释（第 3、5、11 章）。</li>
+<li><strong>变异是信号不是噪声。</strong> 种内变异（第 6 章）与抽样变异（第 11 章）在早期研究中被当作误差，本书把它们提升为研究对象。</li>
+</ol>
+<h2 id="s4-阅读路径建议">阅读路径建议</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>读者</th>
+<th>建议路径</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入门（硕士生、初次接触）</td>
+<td>第 1 → 2 → 5 → 11 章，配合 R 材料</td>
+<td>先建立“定义—选择—指标—抽样”的最小闭环</td>
+</tr>
+<tr>
+<td>群落生态方向</td>
+<td>第 3 → 4 → 5 → 7 章</td>
+<td>距离、过滤、指标、装配四件事构成完整链条</td>
+</tr>
+<tr>
+<td>生态系统功能方向</td>
+<td>第 1 → 5 → 9 → 10 章</td>
+<td>从响应转向效应，再接多营养级</td>
+</tr>
+<tr>
+<td>昆虫／土壤动物方向</td>
+<td>第 1 → 2 → 6 → 10 → 12 章，再回补第 5、11 章</td>
+<td>虫态、种内变异与多营养级是本类群的特有难点</td>
+</tr>
+<tr>
+<td>应用与监测方向</td>
+<td>第 2 → 5 → 11 → 12 章</td>
+<td>指标可比性与抽样可重复性是监测的生命线</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s5-关于本译本">关于本译本</h2>
+<p>本文件是<strong>中文梗概精译</strong>，不是逐字全译。取舍原则如下：</p>
+<ul>
+<li><strong>保留</strong>：全部核心概念的定义、指标体系的结构与公式、方法与 R 工具的名称与用途、作者明确指出的争议与陷阱、关键数值与判据；</li>
+<li><strong>压缩</strong>：具体案例的叙事细节、作者的个人经历、文献综述的展开、图表的美术描述；</li>
+<li><strong>标注</strong>：凡属译者补充的解释、类比与向昆虫研究的迁移推断，均以「〔推断〕」或「译者注」标出，与原文观点严格区分；</li>
+<li><strong>术语</strong>：首次出现给出英文原文，全书末附中英对照表；</li>
+<li><strong>未逐字核对之处</strong>：涉及具体页码、文献年份与作者时，若原始 PDF 文本层无法确认，标注“（待核对）”，不做猜测。</li>
+</ul>
+<p>全书第二部分（第 13–20 节）为译者撰写的昆虫功能性状研究迁移指南，不属于原著内容。</p>
+<h1 id="s6-第一部分-全书梗概精要">第一部分 全书梗概精要</h1>
+<h2 id="s7-第-1-章-总论">第 1 章 总论（General Introduction）</h2>
+<p><strong>一句话主旨</strong>：用性状取代物种名录作为生态学的“通货”，从而把群落如何被环境组装、以及物种丧失如何改变生态系统过程，放进同一个可预测的因果框架。</p>
+<p><strong>核心要点</strong></p>
+<ol>
+<li>
+<p><strong>为什么需要性状途径。</strong> 物种数目庞大、区域物种库各不相同，导致“物种组成”在跨区域比较时几乎不可通约——同一片草地类型在中国的物种名单与在欧洲完全不同。性状途径的核心假设是：<strong>性状相似的物种行为相似</strong>，因此关于“干旱加剧后群落会怎样”的推断可以从一个区域迁移到另一个区域（第 1.2 节）。书中把这一转向称为从“物种名与物种数”到“性状”的度量革命，其现实动力来自预测全球变化影响的需求。</p>
+</li>
+<li>
+<p><strong>功能性状的严格定义。</strong> 书中采用 Violle 等（2007）的定义：<strong>任何可在个体水平测量的形态、生理或物候特征</strong>（动物另加“行为”），并且必须通过生长、繁殖、存活三条路径影响适合度。定义含三个要件：① 个体水平——这是与进化生物学对接的接口；② 必须影响适合度；③ <strong>不得涉及环境或其他组织层次</strong>。第三要件排除了只能由多个个体聚合得出的属性，例如生境宽度、分布区大小、Ellenberg 指示值。</p>
+</li>
+<li>
+<p><strong>“功能性”取决于语境。</strong> 书中以蜘蛛为例：失水速率（单位体重单位时间失水量）在干旱条件下直接决定存活，是功能性状；而低温耐受下限虽可测、在寒地也具功能性，但在干旱情境下与适合度无关，此时不算功能性状。因此“几乎所有可测的都是性状，但‘功能性’由环境情境与研究问题决定”。这一条对跨类群借用性状清单是重要警告。</p>
+</li>
+<li>
+<p><strong>代理性状的合法用法。</strong> 体大小在陆生等足类中与干旱存活相关，但相关强度弱于失水速率——此时体大小是失水速率的<strong>代理（proxy）</strong>或<strong>功能标记（functional marker）</strong>。代理在数据难获取时被广泛使用，但与性能的连接更松散，使用前应检验其与目标功能性状的实际相关性。书中引 Arnold（1983）的路径框架：功能性状 → 性能性状（生长率、繁殖输出、存活）→ 个体适合度；代理则以更松的连接并入这条链。</p>
+</li>
+<li>
+<p><strong>响应性状与效应性状。</strong> 同一性状可以两副面孔：固氮既让植物在贫氮土壤中存活（响应），又提高生态系统氮含量、利于他种定植（效应）。Lavorel 与 Garnier（2002）据此区分<strong>响应性状</strong>（使生物得以应对特定胁迫）与<strong>效应性状</strong>（影响其他营养级或生态过程）。书中强调两点：功能性状按定义必然是响应性状，反之不成立；两者并非互为充分条件——失水速率影响适合度却不影响分解，取食速率影响分解却不助其抗旱。凡称某性状“兼具两类”，必须检验而非默认。</p>
+</li>
+<li>
+<p><strong>悬而未决的问题。</strong> 定义里写了“影响适合度”，但真正量化单个性状及其交互对适合度贡献的研究仍很少。此外三个难点：性状多以组合方式起作用，且<strong>不同组合可达到相近适合度</strong>（“替代设计”）；跨类群测量的可比性差（真菌的“体大小”如何测？蚯蚓与等足类的口器缺乏共同表达单位）；以及最核心的一问——能否由响应性状预测组成变化、再由效应性状预测生态系统后果。</p>
+</li>
+</ol>
+<p><strong>关键定义</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>中文术语</th>
+<th>English</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>功能性状</td>
+<td>functional trait</td>
+<td>个体水平可测的形态、生理、物候（含行为）特征，经生长/繁殖/存活影响适合度，且不涉及环境或其他组织层次</td>
+</tr>
+<tr>
+<td>性能性状</td>
+<td>performance trait</td>
+<td>生长率、繁殖输出、存活等适合度组分本身</td>
+</tr>
+<tr>
+<td>代理性状</td>
+<td>proxy trait</td>
+<td>与真正起作用的性状相关、但不直接作用于性能的性状</td>
+</tr>
+<tr>
+<td>响应性状</td>
+<td>response trait</td>
+<td>决定物种如何应对环境变化（胁迫、资源、干扰）的性状</td>
+</tr>
+<tr>
+<td>效应性状</td>
+<td>effect trait</td>
+<td>影响其他营养级或生态系统过程的性状</td>
+</tr>
+<tr>
+<td>功能多样性</td>
+<td>functional diversity</td>
+<td>群落内生物之间的性状差异，可分解为丰富度、均匀度、离散度</td>
+</tr>
+<tr>
+<td>生态系统功能／服务</td>
+<td>ecosystem function / service</td>
+<td>生态系统内的生物、物理或地球化学过程／其中对人类有益的部分</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>关键判据</strong>（本章无显式公式）</p>
+<p>适合度 = f（生长，繁殖，存活）；功能性状经此三者间接作用于适合度，代理性状则经与功能性状的相关性间接连接。</p>
+<p><strong>易错点</strong></p>
+<ol>
+<li>把分布信息当性状：用物种沿梯度的实际分布（观察生态位）定义性状，再去解释“什么决定分布”，构成循环论证。</li>
+<li>默认“功能性”而不检验：大量研究假定性状起作用，却从未测过它与适合度的关系。</li>
+<li>混用响应与效应角色：同一批性状既作因又作果，会得出自我印证的结论。</li>
+</ol>
+<blockquote>
+<p><strong>昆虫研究接口</strong>：昆虫的 CTmax、失水速率、翅载荷是较“硬”的功能性状；而“生境偏好等级”“寄主专一性评分”若由分布数据反推，则属观察生态位，不宜再作预测变量。</p>
+</blockquote>
+<h2 id="s8-第-2-章-性状选择与标准化">第 2 章 性状选择与标准化（Trait Selection and Standardization）</h2>
+<p><strong>一句话主旨</strong>：性状不是“能测就测”，而须由明确假设驱动筛选，并用标准化协议与元数据换取跨物种、跨研究、跨生物群系的可比性。</p>
+<p><strong>核心要点</strong></p>
+<ol>
+<li>
+<p><strong>选性状是决定性的方法学步骤。</strong> 书中直接批评一种常见做法——挑文献里现成或最易测的几个性状——认为这会产出弱结果，并加剧外界对性状途径的怀疑。正确起点是陈述候选性状与目标梯度（或目标过程）之间因果联系的假设与预期。书中以蜜蜂的<strong>翅基间距（inter-tegula distance）</strong>为例：两翅与胸部连接点之间的距离，其下方为驱动翅的飞行肌，间距越大肌肉越大、飞行距离越远，因此传粉研究应纳入该性状——这是一个“机制先于测量”的范例。</p>
+</li>
+<li>
+<p><strong>三步框架：先定驱动或过程，再定性状，最后做减法。</strong> 第一步，精确界定研究对象是胁迫因子还是生态系统过程——若是响应研究，所选性状应代表“环境条件—个体表现”之间的相关链；若是效应研究，则聚焦性状对目标过程的作用（研究传粉选毛被与喙长，研究分解选食碎屑动物的取食速率）。第二步务实取舍：理想清单常因数据库缺值或测量昂贵而不可行，且候选性状彼此相关。第三步用逐步方法找出最简约的性状集合。</p>
+</li>
+<li>
+<p><strong>性状数目的硬规则。</strong> 书中给出一句可操作的判据：<strong>纳入的性状数不应超过你拥有明确假设的性状数</strong>。以多性状分析掩盖假设缺失，尤其当混入非功能性状时，会让功能多样性指数产出误导性结论。多性状确实通常比单性状信息量大，但机制解释更难；较新的思路是从大性状集中辨识真正解释“总体策略”的少数维度，剔除无贡献者。</p>
+</li>
+<li>
+<p><strong>数据来源的取舍逻辑。</strong> 数据库（植物 TRY、LEDA；无脊椎动物 BETSI、Carabids.org、GlobalAnts、freshwaterecology.info 等）能解决覆盖度问题，但有一条经验规则：<strong>研究问题越局域、越依赖语境，数据库性状的可用性越低</strong>。因为库中值多是跨种群、跨生境的个体平均，其环境条件与你的缺值情境不同，会掩盖真实的性状—环境关系。使用数据库还隐含一个强假设——物种间的性状排序在各环境下一致；局域尺度上这一假设常成立，跨生境则不保证。另需注意分类学“骨架”问题：同物异名与拼写错误在大物种清单中并不罕见。</p>
+</li>
+<li>
+<p><strong>什么时候必须自测。</strong> 研究局域过程、目标性状在种群内或种群间变异大、物种存在明显多型或性二型、或研究对象涉及表型可塑性与局域适应时，应自行测量。书中举熊蜂一例：乡村个体比城市同种个体具更大的翅基间距、更长的喙、更大的花粉篮与更长的翅，而两地内部变异同样很大——这正是“数据库均值会抹掉信号”的典型。</p>
+</li>
+<li>
+<p><strong>性状值的表达类型会改变结论。</strong> 同一性状可表达为连续（体长 mm）、离散（腿数）、有序（小/中/大=1/2/3）或名义（食性类型）。有序变量的陷阱是：<strong>数学间距相等不代表真实间距相等</strong>——长喙的 <em>Bombus hortorum</em> 喙长可达短喙 <em>Hylaeus pictipes</em> 的十余倍，而编码为 1、2、3 时间隔恒为 1。多类别性状需“模糊编码”（每类一列，行内合计为 1）。物候等<strong>循环性状</strong>（开花日、活动期）不能按线性差处理：1 月与 12 月的距离应是 1 个月，不是 11 个月。</p>
+</li>
+<li>
+<p><strong>缺失值不是随机缺失。</strong> 稀有物种、某些支系、信息贫乏的性状会被系统性漏测。整行删除既缩样本又引偏倚，且被删物种往往正是群落中的优势种。更好的顺序是：同属均值 → 系统发育插补 → 统计插补 → 删除性状或物种；任何一步都要做敏感性分析。系统发育插补的前提是性状保守，且可能引入虚假相关。</p>
+</li>
+<li>
+<p><strong>标准化是可比性的唯一来源。</strong> 目前已有多部类群手册：植物（Cornelissen 等，经 Pérez-Harguindeguy 等扩展）、<strong>无脊椎动物（Moretti 等，2017）</strong>、原生生物、真菌。一份合格协议含四段：定义与相关性、测什么与怎么测（含单位与计算公式）、补充说明（替代技术与陷阱）、参考文献。除测量本身外，还必须报告采样点的经纬度海拔、采样期温度与降水、土壤性质，以及测量时的发育阶段、性别、社会品级、驯化条件——否则种内变异中混杂的环境效应会被误读为遗传分化。</p>
+</li>
+</ol>
+<p><strong>关键定义</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>中文术语</th>
+<th>English</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>翅基间距</td>
+<td>inter-tegula distance</td>
+<td>蜜蜂两翅基间距，反映飞行肌大小与飞行距离</td>
+</tr>
+<tr>
+<td>性状综合征</td>
+<td>trait syndrome</td>
+<td>一组协同变化（正或负相关）的性状组合</td>
+</tr>
+<tr>
+<td>模糊编码</td>
+<td>fuzzy coding</td>
+<td>多列虚拟变量按比例分配归属，行内合计为 1</td>
+</tr>
+<tr>
+<td>有序性状</td>
+<td>ordinal trait</td>
+<td>类别有序但数学间距不等于真实间距</td>
+</tr>
+<tr>
+<td>循环性状</td>
+<td>circular trait</td>
+<td>位于循环尺度上的性状（物候、角度）</td>
+</tr>
+<tr>
+<td>标准协议</td>
+<td>standardized protocol</td>
+<td>规定取样对象、条件、单位与计算的统一规程</td>
+</tr>
+<tr>
+<td>分类骨架</td>
+<td>taxonomic backbone</td>
+<td>数据库统一采用的分类系统</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>易错点</strong></p>
+<ol>
+<li>以“易测／现成”代替“假设相关”。</li>
+<li>以多性状掩盖假设缺失，把非功能性状混进功能多样性计算。</li>
+<li>数据库性状的语境错配，隐含“排序跨环境一致”的强假设。</li>
+<li>有序编码的等间距假设失真；连续性状转离散损失统计功效。</li>
+</ol>
+<blockquote>
+<p><strong>昆虫研究接口</strong>：昆虫性状库多为欧洲区域尺度且缺协议元数据，用于局域研究前须核查来源生境；虫态、性别、社会品级必须固定，否则“物种均值”会被样品结构污染。</p>
+</blockquote>
+<h2 id="s9-第-3-章-差异的生态学-类群还是连续谱">第 3 章 差异的生态学：类群还是连续谱（The Ecology of Differences: Groups vs Continuum）</h2>
+<p><strong>一句话主旨</strong>：物种间的性状差异既可用“功能群”离散化，也可用“连续谱”量化；而从性状矩阵到距离矩阵这一步看似技术性，实则塞满了会扭曲结论的隐性假设。</p>
+<p><strong>核心要点</strong></p>
+<ol>
+<li>
+<p><strong>从“分箱”到连续谱。</strong> 分类传统极早：Theophrastus 分树、灌木、草本；Raunkiær（1934）只用<strong>单一性状</strong>——不利季节更新芽的位置——建立生活型系统，与气候分布相关性相当好，是“形态与功能等价”的经典示范。1990 年代 Smith 等主编《Plant functional types》的号召逻辑很直白：多数物种的生态学一无所知，与其等物种信息积累，不如先把物种多样性简化为功能与结构的多样性。</p>
+</li>
+<li>
+<p><strong>不存在普适的功能群。</strong> 分组前必须回答“为了什么分”：若目标是“响应相似”，得到的是<strong>功能响应群</strong>；若目标是“效应相似”，得到的是<strong>功能效应群</strong>。一年生植物在干旱化与放牧加剧下响应为正，故构成响应群；固氮与非固氮之分足以预测土壤氮的差异，故构成效应群。Theophrastus 的树/灌木/草本虽有形态差异，却不足以构成功能群——因为它没有锚定任何具体的胁迫或过程。</p>
+</li>
+<li>
+<p><strong>权衡是连续谱的理论基础。</strong> 资源有限，物种必须在防御、繁殖、生长之间取舍。r/K 选择（MacArthur &amp; Wilson 1967）是最著名的两极框架：r 端高繁殖力、小体形、早成熟、强扩散；K 端大体形、长寿命、少而存活率高的后代。关键区别在于：<strong>r/K 可表达为连续谱</strong>，物种可处中间或混合策略，其目的不是分组而是刻画某策略在分化轴上的位置。Grime（1979）的 C-S-R 把 K 拆成竞争（C）与胁迫（S），R 对应干扰；Westoby（1998）的 L-H-S 则主张预先锁定三个性状（比叶面积、株高、种子质量）以换取全球可比性。书中对 C-S-R 的评价很克制：其最大价值在沟通力，而非精确性——不同干扰（放牧 vs 火烧）偏好的性状并不相同，“竞争”被默认与体大小挂钩也受质疑。</p>
+</li>
+<li>
+<p><strong>用多变量分析找“谱”。</strong> 主成分分析把多维性状压缩为少数可解释轴。植物学界的经典结果是<strong>叶经济谱</strong>：一端是高光合速率、快回报、低防御的“获取型综合征”，另一端是低光合、慢回报、高防御的“保守型综合征”。全球尺度分析还发现第一轴多与大小相关、第二轴与叶性状相关，最大分化出现在木本与草本之间——Theophrastus 两千年前的直觉在数值上重现。</p>
+</li>
+<li>
+<p><strong>物种 × 性状矩阵的编码规则。</strong> 行是物种、列是性状。定量列填物种均值；二元性状记 0/1；无序多级性状（如生活型、食性）只能作因子；可多选的类别（颜色、食物类型）需多列模糊编码；物候需起止两列。这里每个决定都会传导到下游的距离与指数。</p>
+</li>
+<li>
+<p><strong>距离计算的三重陷阱。</strong> ① <strong>相关性状被重复加权</strong>：若盲目用 Gower，五个互相关的叶性状合计占 5/7 权重，等于让“叶”这一维度压过株高与种子质量。解法是先按性状组各算一个距离再平均，或改用 PCA/PCoA 得分。② <strong>二元性状权重过高</strong>：模拟显示，一个随机 0/1 性状约使一半物种对的距离为 1，而定量性状只有极小值—极大值那一对为 1；合并后二元性状对总距离的影响约为定量性状的两倍。作者建议显式赋权（如定量 0.7、二元 0.3）。③ <strong>未作对数转换</strong>：株高、叶面积、种子质量应在对数尺度刻画，否则大值物种的差异被夸大、小值物种相差一倍也被判为相似。</p>
+</li>
+<li>
+<p><strong>gowdis 对模糊编码的失效。</strong> 这是本章最实用的技术警告：若一个性状被编成三列（红/黄/蓝），<code>gowdis</code> 会把它当成三个独立性状，于是定量性状只获得 1/5 权重（应为 1/3），颜色获得 3/5（应为 1/3），且无法通过手工赋权纠正。正确做法是逐性状计算距离后平均，或使用 <code>trova</code>、<code>gawdis</code>、<code>dist.ktab</code>。</p>
+</li>
+<li>
+<p><strong>先验分组与后验分组。</strong> 先验：先按性状相似性聚类，再检验群间是否存在环境偏好或效应差异。后验：先用群落组成数据（约束排序）定义环境偏好，再用性状（线性模型或回归树）去预测。书中态度明确：聚类结果对算法细节高度敏感，物种归属“很易变”，应优先采用有假设支撑、经验证的分组；后验途径更“中性”，但性状与群的关联可能非因果，属探索性工具。</p>
+</li>
+</ol>
+<p><strong>关键定义</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>中文术语</th>
+<th>English</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>功能响应群／效应群</td>
+<td>functional response / effect group</td>
+<td>响应相似／效应相似于特定驱动或过程的物种集合</td>
+</tr>
+<tr>
+<td>性状权衡</td>
+<td>trait trade-off</td>
+<td>采取一种策略必以削弱另一策略为代价</td>
+</tr>
+<tr>
+<td>C-S-R 三角</td>
+<td>C-S-R triangle</td>
+<td>竞争、胁迫、干扰三策略框架（Grime 1979）</td>
+</tr>
+<tr>
+<td>L-H-S 方案</td>
+<td>L-H-S scheme</td>
+<td>以比叶面积、株高、种子质量三性状刻画植物策略</td>
+</tr>
+<tr>
+<td>叶经济谱</td>
+<td>leaf economic spectrum</td>
+<td>获取型与保守型性状构成的主分化轴</td>
+</tr>
+<tr>
+<td>Gower 距离</td>
+<td>Gower distance</td>
+<td>各性状差异以数据集内最大差标准化到 0–1 后合并</td>
+</tr>
+<tr>
+<td>替代设计</td>
+<td>alternative design</td>
+<td>不同性状组合达到相近适合度或效应</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>关键公式</strong></p>
+<p>单性状差异（二元）：d_ij = |x_i − x_j|，取值 0 或 1。</p>
+<p>Gower 标准化（定量）：d_ij = |x_i − x_j| / (max(x) − min(x))。书中例：最大差 60 cm 时，10 与 20 之差为 10/60 = 0.17，10 与 30 之差为 20/60 = 0.33。</p>
+<p>多性状合并：算术平均 D_ij = (1/p)Σ_k d_ijk（例：(0.17+1)/2 = 0.58）；或欧氏式 D_ij = √(Σ_k d_ijk²)（例：√(0.17²+1²) = 1.01）。</p>
+<p><strong>方法与 R 工具</strong></p>
+<p><code>FD::gowdis</code>（Gower 距离，支持赋权）、<code>ade4::dudi.mix</code>（混合性状对应分析）、<code>ade4::dist.ktab</code>、<code>ade4::k.dist.cor</code>（评估各性状对总距离的贡献）、<code>cluster::daisy</code>、<code>trova</code>、<code>gawdis</code>。路径：纯定量 → PCA → 欧氏距离；混合或含缺值 → Gower → PCoA。</p>
+<p><strong>易错点</strong></p>
+<ol>
+<li>gowdis 把多列模糊编码当成多个性状，权重被稀释。</li>
+<li>相关性状重复加权，单一维度垄断功能空间。</li>
+<li>未对数转换，功能空间被大个体物种占据。</li>
+<li>聚类结果随算法细节漂移，却被当作生物学结论报告。</li>
+</ol>
+<blockquote>
+<p><strong>昆虫研究接口</strong>：昆虫性状矩阵几乎必然混合连续（体长、翅长）、二元（有无翅、滞育）与无序多级（食性、巢址）三类，且体长跨数量级；直接对全矩阵跑 <code>gowdis</code> 会同时踩中上述三个陷阱。建议分组算距离再平均，并先对体型类性状取对数。</p>
+</blockquote>
+<h2 id="s10-第-4-章-响应性状与过滤隐喻">第 4 章 响应性状与过滤隐喻（Response Traits and the Filtering Metaphor）</h2>
+<p><strong>一句话主旨</strong>：环境通过一系列“过滤器”按功能性状筛选物种，因此沿环境梯度会在种内、种间与群落三个层次上留下有规律的性状变化；三个层次回答不同问题，不能互相替代。</p>
+<p><strong>核心要点</strong></p>
+<ol>
+<li>
+<p><strong>思想史线索。</strong> 从 18–19 世纪把区系与物理化学环境联系起来的传统（“形态即功能”），到 Schimper 与 Warming 对植物、Semper 对动物适应性的系统描述，再到 Möbius 提出生物群落（biocoenosis），生态学分成研究单种与环境关系的个体生态学与研究共存群落关系的群落生态学。</p>
+</li>
+<li>
+<p><strong>种内层次。</strong> Clausen、Keck 与 Hiesey 沿美国内华达山脉海拔梯度研究蓍草，发现种群间株高与生长型显著分化，并开创<strong>同质园（common garden）</strong>实验——把不同来源个体置于同一环境，以分离遗传分化与表型可塑性。这一设计在第 6 章被系统化。核心追问是：表型变异来自遗传分化还是环境？只有前者才可能导向局域适应与成种。</p>
+</li>
+<li>
+<p><strong>种间层次。</strong> Whittaker 在大烟山记录多树种多度沿湿度梯度的连续、钟形变化，各物种峰值与边界互不重合，由此把<strong>梯度分析</strong>形式化，并发展出排序方法。再进一步，是把性状与多度、环境直接联结：用 Raunkiær 生活型在三个气候区中的比例差异说明暖区多高位芽、冷区多地面芽与地下芽。这类工作都属于<strong>先验的、假设驱动的</strong>功能群划分。</p>
+</li>
+<li>
+<p><strong>梯度的三种类型。</strong> 资源梯度（被消耗的代谢物质）、直接梯度（直接影响生理但不被消耗，如温度、pH）、间接梯度（对直接梯度的近似，如用海拔代气候）。间接梯度易测却危险：海拔同时混杂温度、降水与放牧，多个直接效应往往无法拆分。<strong>尺度</strong>同样关键：年均温在相距 10 km 的两点可能相同，而土壤性质在不足 1 m 内即可迥异。</p>
+</li>
+<li>
+<p><strong>过滤隐喻及其边界。</strong> 物种按性状从区域物种库中被“筛”入局域群落。书中用孔径递减的筛子作类比：只有颗粒（性状）合适的才能通过。完整图景包括进化时间尺度形成的区域物种库、扩散过滤（如企鹅与北极熊各自困于一极）、以及局域的<strong>非生物过滤与生物过滤</strong>（竞争、促进、传粉、寄生）。作者随即强调：<strong>层级是概念建构而非现实写照</strong>，各过程同时发生且大量重叠，仅凭观测数据通常无法分离各过滤器的效应。</p>
+</li>
+<li>
+<p><strong>三个分析层次的差异。</strong> (a) 种内：每个种群以平均性状值对应一个点；(b) 种间：以物种在梯度上的最适位置（多度峰值或约束排序得分）对应性状值；(c) 群落：把共存种性状聚合为群落加权均值。经典例证是：叶片大小、比叶面积与物种光照偏好在种间层次关系很弱，但聚合成群落均值后关系明显增强。<strong>种间关系弱不等于没有过滤</strong>，层次选择必须由假设决定，而不是由显著性决定。</p>
+</li>
+<li>
+<p><strong>性状与适合度、分布模型。</strong> 性状—适合度联系是整条路径的前提，却因需全生活史数据而检验不足；现有证据显示不同性状对应不同适合度组分，且大部分变异未被解释。物种分布模型以实际生态位预测分布，性状可改进它：把性状及其交互纳入多物种分布模型，或用最大熵方法以环境与性状均值预测多度。多个模型叠置还可预测功能多样性与群落平均性状。</p>
+</li>
+</ol>
+<p><strong>关键定义</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>中文术语</th>
+<th>English</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>环境梯度</td>
+<td>environmental gradient</td>
+<td>某因子在空间或时间上的逐渐变化</td>
+</tr>
+<tr>
+<td>资源／直接／间接梯度</td>
+<td>resource / direct / indirect gradient</td>
+<td>被消耗的物质／直接影响生理的变量／对前两者的近似</td>
+</tr>
+<tr>
+<td>环境过滤</td>
+<td>environmental filtering</td>
+<td>环境按性状从物种库中筛除不适物种</td>
+</tr>
+<tr>
+<td>扩散限制</td>
+<td>dispersal limitation</td>
+<td>因无法到达而缺席，非性状筛选</td>
+</tr>
+<tr>
+<td>基础／实际生态位</td>
+<td>fundamental / realized niche</td>
+<td>无互作时可维持种群的条件集／实际观测到的生态位</td>
+</tr>
+<tr>
+<td>同质园实验</td>
+<td>common garden</td>
+<td>不同来源个体同环境栽培，分离遗传与可塑性</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>关键判据</strong>（本章无功能性指数公式）</p>
+<p>物种沿梯度的多度分布可视为单峰曲线：峰值是该物种的<strong>最适值</strong>，宽度代表<strong>专化程度</strong>（窄为专性种，宽为泛化种）。约束排序中，RDA 假定线性关系（适于窄梯度），CCA 假定单峰关系（适于宽梯度）——这是方法选择的判据。</p>
+<p><strong>方法与 R 工具</strong></p>
+<p>梯度分析与排序；<code>vegan::rda</code>／<code>cca</code>（物种得分可作生态位最适指示）；<code>ade4::fourthcorner</code>（联结物种×样方、物种×性状、样方×环境三张表）；<code>ade4::rlq</code>；回归树（处理性状组合的非线性与交互）；分布模型与叠置。</p>
+<p><strong>易错点</strong></p>
+<ol>
+<li>把过滤层级当成真实机制，忽略各过滤器同时作用。</li>
+<li>用间接梯度代替机制，把未测因子误读为气候效应。</li>
+<li>混淆分析层次，用“种间不显著”否定全部过滤。</li>
+<li>把“通过筛选”等同于“适合度高”——实际生态位通常小于基础生态位。</li>
+</ol>
+<blockquote>
+<p><strong>昆虫研究接口</strong>：昆虫多为扩散受限类群，<strong>扩散过滤常比性状过滤更主导</strong>局域群落组成；若不把扩散能力（翅型、翅载荷）作为性状纳入，或不用景观连通性显式建模，就会把扩散限制误判为环境过滤。</p>
+</blockquote>
+<h2 id="s11-第-5-章-群落指标">第 5 章 群落指标（Community Metrics）</h2>
+<p><strong>一句话主旨</strong>：群落功能结构要用“多指标”刻画——CWM 代表优势性状（第一矩），功能多样性代表性状差异程度（第二矩）；每个指数都有数学与生态上的适用边界，必须知道它究竟算了什么、依赖什么。</p>
+<p><strong>核心要点</strong></p>
+<ol>
+<li>
+<p><strong>两个基本面。</strong> 一组数值的分布可用矩刻画：第一矩为均值、第二矩为方差、第三矩为偏度、第四矩为峰度，书中聚焦前两矩。术语上作者主张用“群落功能性状结构”或“性状分布”统称所有指数，而把“功能多样性”严格限于<strong>性状差异程度</strong>，从而把 CWM 排除在 FD 定义之外——这与部分文献把两者统称 FD 的做法不同。</p>
+</li>
+<li>
+<p><strong>CWM 的含义。</strong> 各物种相对多度加权的性状均值。定量性状的 CWM 可解释为“从群落中随机抽一个个体，最可能遇到的性状值”；定性性状（0/1 编码）的 CWM 则是该类别的个体比例。书中算例：三个鱼类群落的体长 CWM 分别为 30、23.7、46.7。缺性状值时该物种被剔除并重算相对多度——若被剔除的是占比 10% 的物种，CWM 可从 46.7 偏到 52.7（约 11%），但群落的排序通常不变。</p>
+</li>
+<li>
+<p><strong>多度口径决定结论。</strong> 多度可用个体数、生物量、盖度、频度表示。森林株高的例子很尖锐：以个体数计时草本数量远多于乔木，CWM 接近草本高度；以盖度计时乔木权重上升；以生物量计时 CWM 几乎等于乔木值。三种口径没有先验优劣，但必须与生态问题匹配并明确报告。数据变换同样改变结论：log 变换压缩优势度，群落越不均匀，变换的影响越大。</p>
+</li>
+<li>
+<p><strong>CWM 的软肋与辩护（Box 5.1）。</strong> 极端例子：两个群落物种完全相同，仅蒲公英在施肥区多度增至三倍，则花色与比叶面积的 CWM 都会显著“响应”施肥——但花色显然不是响应性状，真正的机制是比叶面积带来的快速资源获取。批评者据此认为 CWM 会高估性状—环境关系的显著性；作者的反驳是：过滤也可能只作用于极少数“赢家”，而无论由几个物种引起，CWM 的变化都真实影响生产力、分解与传粉。结论是 CWM 不应轻弃，但应结合加权／非加权／对数加权三套结果与零模型共同判断。</p>
+</li>
+<li>
+<p><strong>功能多样性指数家族。</strong> ① <strong>范围与凸包</strong>：单性状极差；多性状为最小包络体积（FRic），随物种数增加，需零模型标准化。② <strong>距离和</strong>：所有成对差异之和（FAD）、功能树总枝长、以及其按功能单元数的平均（MFAD）——三者均不含多度，且与物种丰富度强正相关，不标准化时信息量不超过丰富度。③ <strong>方差</strong>：利用全部物种、可加权、抗离群值优于极差，但仍有单位与“方差随均值增长”的问题。④ <strong>平均差异度</strong>：MPD（排除对角线）、Rao 二次熵（含对角线、按 p_i p_j 加权）、FDis（物种到质心的加权平均距离）、FDiv（多度是否偏向体积边缘）。⑤ <strong>规则性</strong>：FEve、FRO、MNTD 及其标准差，描述物种在性状空间中是否等距，理论上对应极限相似性，但同时混合“性状间距规则性”与“多度均匀度”，解释困难，书中明确建议慎用。</p>
+</li>
+<li>
+<p><strong>组分、冗余与稀有性。</strong> 常把 FD 拆为功能丰富度（占据空间量）、功能均匀度（多度分布的规则性）、功能分歧度（多度是否偏向边缘），但归类并无定论。<strong>功能冗余</strong>刻画“失去一个物种后功能结构是否稳定”，可用 Simpson 减 Rao 表达；它与物种丰富度天然强相关，过度相关时信息量不超过丰富度。<strong>功能稀有性</strong>以单物种的平均距离或最近邻距离衡量，可用于识别“失去后功能损失最大”的物种。</p>
+</li>
+<li>
+<p><strong>多样性分解与 R 陷阱。</strong> β 多样性有加性（γ=α+β）与乘性（γ=α×β）两种分解。功能丰富度类指数可直接用于 α、γ 再推 β；均匀度类随物种数下降，可能算出负 β（生物学上无意义）。书中推荐 Rao，但要求：γ 尺度的相对多度取各样点 p_i 的均值；把 Rao 转为<strong>等效数</strong>，否则 β 被系统性低估——Simpson 口径下两个完全不同的群落 β 只有 33%，等效数下才是应有的 50%。</p>
+</li>
+</ol>
+<p><strong>关键公式</strong></p>
+<p>设 N 个物种，p_i 为相对多度（Σp_i = 1），x_i 为性状值，d_ij 为差异度（0–1）。</p>
+<ul>
+<li>群落加权均值：CWM = Σ p_i x_i</li>
+<li>方差：Var = Σ p_i (x_i − CWM)²</li>
+<li>Rao 二次熵：Rao = Σ_i Σ_j p_i p_j d_ij（对角线项 d_ii = 0，故等价于成对求和再乘 2）；当所有 d_ij = 1 时退化为 Simpson 指数 1 − Σp_i²，故 Rao 是 Simpson 的功能推广（要求 d_ij ∈ [0,1]）。</li>
+<li>平均成对差异度：MPD = Rao / Simpson，Simpson = 1 − Σp_i²</li>
+<li>方差与 Rao 的等价关系：Σ p_i (x_i − CWM)² = Σ_i Σ_j p_i p_j d_ij² / 2</li>
+<li>功能离散度：FDis = Σ p_i m_i（m_i 为物种到质心的距离；单性状时等于标准差）</li>
+<li>功能冗余：Redundancy = (Simpson − Rao) / Simpson = 1 − MPD</li>
+<li>Rao 等效数：Rao_eq = 1 / (1 − Rao)</li>
+<li>β 分解：β_prop = (γ − α)×100/γ；β_prop.norm = β_prop / (1 − 1/n)</li>
+</ul>
+<p><strong>方法与 R 工具</strong></p>
+<p><code>FD::dbFD</code>（一次给出 FRic/FEve/FDiv/FDis 与 CWM）；<code>ade4::divc</code>、<code>ade4::disc</code>；<code>picante::mpd</code>、<code>mntd</code>；<code>vegan::adonis2</code>（PERMANOVA）；零模型随机化。</p>
+<p><strong>三个必须警惕的函数行为</strong>（书中明确指出）：</p>
+<ol>
+<li><code>picante::mpd</code> 在 <code>abundance.weighted = TRUE</code> 时会计入对角线，实际给出的是 Rao 值，不是 MPD。</li>
+<li><code>FD::dbFD</code> 经 <code>ade4::divc</code> 计算的“Rao”实为<strong>方差形式</strong>（距离平方除以 2），并非 Simpson 的推广。</li>
+<li><code>ade4::disc</code> 同理。直接套用函数名而不核对公式，会得到无法与 Simpson 对接、也无法正确分解的数值。</li>
+</ol>
+<p><strong>易错点</strong></p>
+<ol>
+<li>CWM 的“单种驱动”：一个优势种的多度变化即可让与机制无关的性状显著“响应”。</li>
+<li>FD 指数对物种丰富度的依赖：未标准化的 FRic/FAD 往往只是丰富度的另一种表达。</li>
+<li>多度口径与变换改变结论，却不写进方法。</li>
+<li>规则性指数解释含混，一个数值下降可能源于两种完全不同的机制。</li>
+</ol>
+<blockquote>
+<p><strong>昆虫研究接口</strong>：诱捕数据（马氏网、陷阱、灯诱）的“个体数”不等于真实多度，直接作权重会让 CWM 偏向高活动性类群；应优先用生物量或标准化捕获率，并同时报告多套口径。昆虫性状多为离散类别（翅型、食性），其 d_ij 赋值主观性大，Rao/FDis 必须做赋值敏感性分析。</p>
+</blockquote>
+<h2 id="s12-第-6-章-种内性状变异">第 6 章 种内性状变异（Intraspecific Trait Variability）</h2>
+<p><strong>一句话主旨</strong>：把物种视为“固定平均性状的静态实体”只是简化；种内变异真实存在、不可忽略，它改变物种通过过滤的能力、影响群落组装与生态系统过程，也改变功能多样性的算法。</p>
+<p><strong>核心要点</strong></p>
+<ol>
+<li>
+<p><strong>定义与两个来源。</strong> 种内性状变异（ITV）指同一物种内一组个体所表达的性状值集合，可在单点单种群内测量，也可跨景观乃至整个分布区测量，因而<strong>具有尺度依赖性</strong>。来源有二且常交互：<strong>遗传变异</strong>（重组、突变、漂变、选择、迁入）与<strong>表型可塑性</strong>（同一基因型在不同环境下产生不同表型）。严格说可塑性是“个体内”的变异，采样多个个体得到的 ITV 不能全称可塑性，但文献常混用。书中举了多个昆虫与两栖类的例子，例如蚱蜢成虫体色由若虫期所经历的基质颜色决定；蝌蚪遇潜水甲虫时尾变大以诱敌、遇鱼类时尾变浅以提高逃逸速度——<strong>同一物种对不同捕食者给出方向相反的形态响应</strong>。</p>
+</li>
+<li>
+<p><strong>反应规范与 G×E。</strong> 反应规范是单基因型性状值随环境变化的曲线，斜率反映可塑性强度；两条反应规范交叉，意味着两物种在不同环境极端各有优势。表型还受基因型×环境交互与<strong>跨代表型可塑性</strong>（常经表观遗传修饰）影响——缺素亲代的幼苗会增加根系分配。</p>
+</li>
+<li>
+<p><strong>为什么重要：从成种到生态系统。</strong> ① 同域成种：初始性状多态使个体占据不同生态位，进而生殖隔离；植食性昆虫的<strong>寄主宗</strong>（host race）是最经典的例子——不同寄主宗在体尺、体色、生活史上分化。② 种群层面：基因型数目增加可提升生产力并沿食物网级联，效应大小取决于基因型间生活史性状的差异程度。③ 适应与分布：表型变异高的种群通常表现更好、对生境质量变化更不敏感，分布区也往往更广（多食性夜蛾分布区大于寡食性种）。④ 入侵：扩散能力本身存在种内变异，长翅型在新生分布边缘富集、在老种群中完全缺失。⑤ 群落组装：若只用平均性状，等于假定物种“全有或全无”地通过过滤器；纳入 ITV 后，即使某物种按均值本应被排除，少数偏离均值的个体仍可能通过过滤——这是本章的核心论点。</p>
+</li>
+<li>
+<p><strong>性状介导的互作与生态系统过程。</strong> 邻体可塑造性状：个体比叶面积与株高受邻体性状值与邻体密度影响，其效应甚至强于降水格局。物候错配是另一类：春季增温使树木发芽提前多于食叶蛾孵化提前，导致幼虫取食期与叶片低酚期错开；上层捕食者的繁殖期又未能同步，三层营养级的时间耦合被拆解。在生态系统层面，同一物种不同个体的凋落物质量差异，其幅度可与种间差异相当，足以解释同一条溪流中分解速率的差异。</p>
+</li>
+<li>
+<p><strong>量化：种内与种间的方差分解。</strong> 最简单的是变异系数 CV = SD/均值，无量纲、便于跨物种比较，但它<strong>破坏方差的可加性</strong>，不能用于分解。基于平方和分解的方法把总方差拆为种间与种内两部分。书中算例：3 个物种、12 个个体的数据，种间平方和 32、残差 27，故种间占 54%、种内占 46%。全球植物群落整合显示种内变异平均约占 25%——种间差异通常更大，但种内部分不可忽略。wITV 高意味着物种间性状分布高度重叠；若重叠随物种丰富度上升而下降，支持极限相似性；若上升，支持均衡化机制；若无关系，支持中性组装。</p>
+</li>
+<li>
+<p><strong>区分“种内调整”与“物种周转”。</strong> 沿梯度 CWM 的变化可源于物种更替，也可源于同种个体的性状调整。用“全数据集固定物种均值”算出的 CWM 与“各样方实测值”算出的 CWM 之差，只能归因于种内调整；两者之差占总变化的比例即<strong>种内调整效应</strong>。二者还可能协变：施肥同时选出更高的物种、并让同种个体长得更高，为正协变；若施肥选出高物种而某些种个体反而变矮，则群落均值被“缓冲”。</p>
+</li>
+<li>
+<p><strong>把 ITV 纳入功能多样性。</strong> 关键是“性状分布重叠”：用均值与标准差构建每种的概率密度（正态或核密度），两物种差异度 = 1 − 重叠面积，该值天然落在 0–1，可直接代入第 5 章所有基于差异度的方法。多性状情形需要多维概率分布——TPD（Trait Probability Density）框架可为物种、群落、区域任意尺度构建分布，因而能在同一框架下同时估计功能丰富度、均匀度、分歧度、冗余与 β 多样性。</p>
+</li>
+</ol>
+<p><strong>关键公式</strong></p>
+<ul>
+<li>变异系数：CV = SD / 均值（无量纲，但不适用于方差分解）</li>
+<li>种内变异占比：wITV = SS_种内 / (SS_种内 + SS_种间)</li>
+<li>种内调整效应：ΔITV = CWM_实测 − CWM_固定；aITV = ΔITV / ΔCWM_总</li>
+<li>基于重叠的差异度：d_ij = 1 − O_ij，O_ij = ∫ min[f_i(x), f_j(x)]dx</li>
+<li>分层方差：Var_总 = Var_样点间 + Var_样点内物种间 + Var_物种内个体间（嵌套随机效应模型）</li>
+</ul>
+<p><strong>方法与 R 工具</strong></p>
+<p>同质园实验（区分遗传与可塑性）；单因素 ANOVA（单性状 wITV）；<code>vegan::adonis2</code>（PERMANOVA，多性状）；<code>nlme::lme</code> + <code>ape::varcomp</code>（嵌套方差分量，自助法求置信区间）；<code>TPD</code> 包（TPD_S / TPD_C / TPD_R 及基于 TPD 的各指数）；hypervolume、nicheRover、dynamic range boxes（多维体积）。</p>
+<p><strong>易错点</strong></p>
+<ol>
+<li>“种内变异小”是未经检验的假设，直接套用物种均值会低估生态位宽度、误判过滤强度。</li>
+<li>把可塑性与遗传分化混为一谈：野外梯度上的差异无法区分二者，必须借助同质园、交互移植或分子标记。</li>
+<li>抽样偏差放大稀有种的 ITV：稀有种个体难采，往往只能取到非随机个体。</li>
+<li>CV 与方差分解不可混用；尺度性状应做对数变换，否则把“单位尺度效应”误读为“种内变异更强”。</li>
+</ol>
+<blockquote>
+<p><strong>昆虫研究接口</strong>：昆虫的虫态、性别、龄期、翅型多型、季节（温度—体型规则）构成五重变异来源，忽略任一层都会让 CWM 与 FD 失真；同质园逻辑在昆虫中可落地为“同温同食饲养一代后再测”。</p>
+</blockquote>
+<h2 id="s13-第-7-章-群落装配规则">第 7 章 群落装配规则（Community Assembly Rules）</h2>
+<p><strong>一句话主旨</strong>：装配规则就是任何限制局域群落中物种数量、多度与身份的约束；把物种换成性状，同一套逻辑就能把“谁在这里”转写为“什么样的性状组合能在这里”——而判断这一点必须借助尺度明确、物种库明确的零模型。</p>
+<p><strong>核心要点</strong></p>
+<ol>
+<li>
+<p><strong>从“棋盘格”到四过程框架。</strong> “assembly rules”一词由 Diamond（1975）研究岛屿鸟类时提出：某些物种对从不同时出现，群落矩阵呈棋盘格，他归因于竞争使生态位相似者共现低于期望。Connor 与 Simberloff（1979）随即指出随机定殖的零模型同样能产生棋盘格，动摇了“格局即竞争”的推断；中性理论进一步把多样性归于扩散与演化。Vellend 把分歧收拢为四个基本过程：<strong>物种形成、扩散、生态选择（含环境过滤与限制相似性）、漂变</strong>。不同学派的分歧，实质是对这四个过程的加权不同；而物种形成的重要性随空间范围扩大而上升，因此<strong>尺度不是技术细节而是理论的一部分</strong>。</p>
+</li>
+<li>
+<p><strong>参考物种库是整套推断的基准。</strong> 书中直言物种库概念“很滑”：可为区域库（生物地理区全部物种）、生境特异库（区域库中能在目标生境存活者）、样点特异库。若研究环境过滤却用区域全部物种作库，会把“根本不能在此存活”的物种算进基准，从而低估过滤强度；若研究扩散限制，则必须排除“即便到达也无法维持种群”的物种。更精细的一层是<strong>暗多样性</strong>：区域库中生态条件适宜却实际缺席的物种集合，只能估计不能确知。有研究比较暗多样性与观测多样性的性状格局，发现暗多样性物种平均扩散能力更弱、胁迫耐受性更差——这是把“缺席”变成可检验性状假说的范例。</p>
+</li>
+<li>
+<p><strong>限制相似性与它的弱化版。</strong> 竞争排除的逻辑链（Lotka–Volterra → Gause 的草履虫实验 → Hutchinson 的浮游生物悖论）引出<strong>性状置换</strong>（同域共存时资源利用相关性状分化大于异域；达尔文雀的喙是经典例证）与<strong>限制相似性</strong>（共存要求物种间生态位重叠存在上限）。严格版本在自然系统中未获普遍支持（资源多维、时空异质、生态位难以化为一维正态）；今日存活的是弱化版——不再问“共存所需的最小差异”，而问“共存物种的性状是否比随机期望更不相似”。</p>
+</li>
+<li>
+<p><strong>现代共存理论：竞争未必导致性状发散。</strong> 限制相似性要求“不同才能共存”，环境过滤要求“相似才能共存”，二者表面冲突。现代共存理论的判据是入侵生长率：若物种 A 以稀少个体进入已达承载量的群落时人均增长率仍为正，则 A 可入侵；稳定共存还要求该增长率随自身密度上升而下降（<strong>负频率依赖</strong>），其机制是种内竞争强于种间竞争。结构化表述为“定殖能力 = 生态位差异 × 适合度差异”。<strong>关键推论</strong>：施肥等富营养条件下，株高更大者占优，竞争反而导致共存物种性状趋同——这与限制相似性的预测相反，也正是“收敛未必等于过滤、发散未必等于竞争”的理论根源。</p>
+</li>
+<li>
+<p><strong>超越成对竞争。</strong> 高阶互作（一个物种对另一物种的效应取决于第三者的密度）、互作链（优势种可缓解中间种对劣势种的抑制）、非传递竞争（石头—剪刀—布）都无法由两两互作推出。促进与互利会扩大基础生态位，倾向有利于性状不同的物种共存。</p>
+</li>
+<li>
+<p><strong>收敛与发散的三重错配。</strong> 经典预期：非生物力量压缩性状取值范围 → 收敛（欠分散）；生物力量使相似者竞争更强 → 发散（过分散）。但书中给出三类混淆：① 同一性状受不同过程相反作用（重种子存活率高、在胁迫下更受青睐，但扩散距离短、繁殖体少，环境过滤与扩散限制可相互抵消而呈现随机格局）；② 不同性状受不同过程作用（同一群落中株高收敛而地下性状发散）；③ 尺度错配——环境过滤需要较宽尺度以涵盖足够环境变异，限制相似性作用于更细尺度，而“细”到何处取决于类群的扩散能力。</p>
+</li>
+<li>
+<p><strong>零模型与标准化效应量。</strong> 零模型的要义是：随机化目标格局，固定其他结构。基础做法是固定各样地物种数，从物种库随机抽 species 组成虚拟群落，重复上千次。缺陷是未固定物种出现频率，于是“观测值偏低”可能源于“稀有种功能独特”而非竞争。更强的约束（矩阵交换、按区域多度比例抽样、分层随机化）代价是可行随机化数目下降。书中给两个尺度敏感的实例：跨海拔检验功能丰富度时必须控制物种丰富度；放牧与海拔混淆时必须把随机化限制在同一海拔带内，否则放牧效应被海拔吸收。</p>
+</li>
+<li>
+<p><strong>应用：从性状预测多度、以装配视角看入侵。</strong> 以性状预测多度被称为生态学“圣杯”。CATS（maxent）模型据“物种性状值与局域加权均值的差距”估计多度，实质把环境过滤与性状收敛设为装配主驱动；traitspace 模型先估计性状的概率分布再用贝叶斯反演多度，因而能同时容纳收敛与发散，并显式纳入种内变异。两者共同局限是无法区分功能冗余物种。入侵研究的关键陷阱是：入侵本身改变了受纳群落的功能结构，因此必须做三重比较（未入侵 vs 入侵；仅用本地种比较；含与不含入侵种的入侵群落）才能区分“易感格局”与“入侵者的实际作用”。</p>
+</li>
+</ol>
+<p><strong>关键定义</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>中文术语</th>
+<th>English</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>装配规则</td>
+<td>assembly rules</td>
+<td>限制群落中物种数量、多度与身份的任何约束</td>
+</tr>
+<tr>
+<td>物种库</td>
+<td>species pool</td>
+<td>作为比较基准的更大物种集合，可分区域／生境／样点三层</td>
+</tr>
+<tr>
+<td>暗多样性</td>
+<td>dark diversity</td>
+<td>区域库中条件适宜却实际缺席的物种集合</td>
+</tr>
+<tr>
+<td>性状收敛／发散</td>
+<td>trait convergence / divergence</td>
+<td>局域性状多样性低于／高于同丰富度随机期望</td>
+</tr>
+<tr>
+<td>限制相似性</td>
+<td>limiting similarity</td>
+<td>共存要求生态位重叠存在上限</td>
+</tr>
+<tr>
+<td>适合度差异／生态位差异</td>
+<td>fitness / niche differences</td>
+<td>决定共存的两项：前者不利、后者有利</td>
+</tr>
+<tr>
+<td>非传递竞争</td>
+<td>intransitive competition</td>
+<td>无普适强弱层级的循环竞争</td>
+</tr>
+<tr>
+<td>标准化效应量</td>
+<td>SES</td>
+<td>观测值与零分布均值之差除以零分布标准差</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>关键公式</strong></p>
+<p>SES = (I_obs − Ī_sim) / SD(I_sim)。|SES| &gt; 1.96 视为单个群落显著偏离随机期望；SES &gt; 0 为过分散，&lt; 0 为聚集。</p>
+<p>排序法 P 值：把观测值与 999 个零值合并升序排列，若观测值列第 k 位，单尾 P = k/1000。</p>
+<p><strong>方法与 R 工具</strong></p>
+<p><code>vegan::oecosimu</code> + <code>commsim</code>（矩阵交换类零模型）；<code>picante::ses.mpd</code>／<code>ses.mntd</code>（可直接套用于性状）；<code>FD::dbFD</code>（提供待检验的指标）；<code>mvabund</code>、<code>vegan::anova.cca</code>（多元整体检验，避免逐性状多重比较）；<code>ade4::rlq</code>／<code>fourthcorner</code>。</p>
+<p><strong>易错点</strong></p>
+<ol>
+<li>格局不能反推过程：收敛既可源于环境过滤，也可源于“优势表型支配下的竞争排除”。</li>
+<li>零模型约束的取舍：约束太少会把稀有种的特殊性状误读为竞争信号，太多则统计功效骤降。</li>
+<li>忽略物种库界定——这往往比指数选择更决定结论。</li>
+<li>用体长这类“多义性状”做单一竞争性状，会混淆发散与收敛的信号来源。</li>
+</ol>
+<blockquote>
+<p><strong>昆虫研究接口</strong>：昆虫研究最常省略物种库这一步（直接用陷阱数据的全部物种作库），会系统性低估生境过滤；对飞行能力强、扩散限制弱的类群，若仍检出“扩散性状收敛”，更可能是采样强度或生境特化的假象。</p>
+</blockquote>
+<h2 id="s14-第-8-章-性状与系统发育">第 8 章 性状与系统发育（Traits and Phylogenies）</h2>
+<p><strong>一句话主旨</strong>：性状不是现世物种的孤立属性，而是演化历史的产物；系统发育既提供“亲缘近者性状相近”的定量基准，也提供处理物种非独立性的工具，还可在性状缺失时代替或补充性状距离——但其解释力取决于性状保守性的强弱。</p>
+<p><strong>核心要点</strong></p>
+<ol>
+<li>
+<p><strong>布朗运动：为何亲缘近者相似。</strong> 若假定性状逐代随机变化、方向无偏、步长取自均值为 0 的正态分布，则性状沿时间的累积变化即布朗运动：任一时刻的性状值服从正态分布，且<strong>方差随演化时间线性增大</strong>。由此得到关键推论：共同祖先越晚的物种对，独立演化时间越短，性状差异的期望与方差越小。书中特别澄清一处易误读：布朗运动给出的不是“亲缘近必然相似”，而是“<strong>亲缘近者性状差异的概率分布更窄</strong>”。</p>
+</li>
+<li>
+<p><strong>保守性与趋同。</strong> 性状保守性指亲缘相近者保留祖先的性状信号；系统发育生态位保守性进一步主张其偏好的生物与非生物条件也相似。反例同样普遍：垫状植物在北极—高山条件下的适应在多个科中独立演化，多肉与食虫植物在远缘科中反复出现——这类“远缘而相似”应称<strong>趋同演化</strong>，书中建议避免用 trait convergence 指称，以免与第 7 章的群落性状收敛混淆。这两种演化模式正是把“性状演化”接到“性状过滤”上的枢纽：<strong>若性状保守，系统发育距离可近似替代多性状距离；若趋同普遍，该替代失效</strong>。</p>
+</li>
+<li>
+<p><strong>系统发育信号：K 与 λ。</strong> K 近似一种方差分析：衡量支系内变异相对于支系间变异的比例，以布朗运动下的期望比值作基准。K = 1 恰如布朗运动预期；K &gt; 1 表示亲缘近者比布朗运动预期还要相似；K &lt; 1 信号较弱；K → 0 几乎无信号。λ 衡量性状值与布朗运动预期的吻合程度，取 0（无信号）到 1（完全符合布朗运动），<strong>上限为 1，故无法表达“比布朗运动更相似”的情形</strong>。两者共同缺陷是把数百万年、上千物种的演化压缩成一个数字。若关心信号随距离如何衰减，可计算系统发育自相关图（对不同系统发育距离计算 Moran's I）。</p>
+</li>
+<li>
+<p><strong>性状真的符合布朗运动吗？答案是“视情况而定”。</strong> 行为相关性状的信号明显弱于生理性状，体型信号最高，但所有类型的跨度都很大——没有任何一类性状可被一刀切判为保守或易变。植物的大规模分析显示多数数据集支持 Ornstein–Uhlenbeck（OU，性状被拉向最适值）优于纯布朗运动；微生物的元分析则发现二值性状信号较高、连续性状信号较低。结论：<strong>保守性是连续谱且支系依赖，不能作先验</strong>。</p>
+</li>
+<li>
+<p><strong>比较方法：PIC、PGLS 与特征向量。</strong> 问题是物种因共享演化史而统计不独立。Felsenstein 的经典例子说明：两个支系各自从祖先独立演化，合并作散点图会看到显著相关，但支系内部并无相关——所谓相关只反映两个祖先的差异。<strong>PIC</strong> 因此不再比较原始值，而比较姐妹类群的性状差（内部节点取两后代均值，差值以分支长度估计的标准差标准化），标准化后的对比值彼此独立。PIC 的局限：对比值无法归属到具体物种，原始信息丢失，且经典实现限于单响应单解释变量。<strong>PGLS</strong> 在普通最小二乘中加入由树导出的方差—协方差矩阵，可容纳多解释变量，响应变量须为连续。另一条路是系统发育特征向量：先算共表型距离，再作 PCoA 得到物种层面的数值轴，把“树”转成“物种 × 轴”的表格，因而可用于单变量与多变量方法。书中明确反对把 PIC 说成“校正”：它改变的是<strong>问题尺度</strong>（跨支系还是支系内），而不是剔除噪声。</p>
+</li>
+<li>
+<p><strong>用系统发育插补性状。</strong> 全体均值填补是“最后手段”；同属值替代隐含“近缘即相似”的假定。更好做法是同时估计该假定成立的程度：<strong>信号高则插补可信，信号低则不可信</strong>；还可把性状间的相关结构一并纳入。</p>
+</li>
+<li>
+<p><strong>系统发育多样性（PD）与群落装配。</strong> 若近缘种性状更相似，理论上可用系统发育距离作为多性状差异的代理。解读规则与第 7 章同构，但多一个前提：系统发育发散的初始解释是竞争排除，收敛的初始解释是环境过滤，<strong>而这仅在高保守性时成立；若保守性低，过滤反而应产生系统发育发散格局</strong>。此外格局随采样尺度变化，“少数强竞争者排除弱竞争者”在保守时同样造成系统发育相似而非发散。更根本的是：用 PD 替代性状距离，必然丢失弱保守或易变性状所携带的信息。</p>
+</li>
+<li>
+<p><strong>合并与解耦。</strong> 把功能距离与系统发育距离加权求和（权重和为 1），再取能最大化解释环境梯度的权重，可推断两条途径的相对贡献。但等权相加时系统发育距离因分布偏斜而获得更高实际权重（与第 3 章混合性状的问题同构）；若两类信息重叠，求和会放大重叠、牺牲各自独特信息。<strong>解耦</strong>的思路是：分别扣除亲缘影响后的功能距离、扣除已测性状影响后的系统发育距离、以及二者的重叠部分。其用途有二——判断“我们是否测全了相关性状”，以及判断性状分化发生在支系内还是支系间。</p>
+</li>
+</ol>
+<p><strong>关键定义</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>中文术语</th>
+<th>English</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>布朗运动模型</td>
+<td>Brownian motion</td>
+<td>性状沿时间无偏随机游走，方差随时间线性增大</td>
+</tr>
+<tr>
+<td>性状保守性</td>
+<td>trait conservatism</td>
+<td>亲缘近者保留祖先性状信号</td>
+</tr>
+<tr>
+<td>系统发育信号</td>
+<td>phylogenetic signal</td>
+<td>性状沿树按特定演化模型演化的程度</td>
+</tr>
+<tr>
+<td>趋同演化</td>
+<td>convergent evolution</td>
+<td>远缘物种独立演化出相似适应</td>
+</tr>
+<tr>
+<td>独立对比</td>
+<td>PIC</td>
+<td>以姐妹类群性状差（标准化）替代原始值</td>
+</tr>
+<tr>
+<td>共表型距离</td>
+<td>cophenetic distance</td>
+<td>两物种在树上距离＝各分支长度之和</td>
+</tr>
+<tr>
+<td>解耦距离</td>
+<td>decoupled distance</td>
+<td>扣除另一方信息后剩下的功能或系统发育距离</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>关键公式</strong></p>
+<ul>
+<li>布朗运动方差累积：Var(y_t) = σ² t</li>
+<li>标准化独立对比：d_i = (X₁ − X₂) / √(v₁ + v₂)</li>
+<li>PGLS：y = Xβ + ε，ε ~ N(0, σ²C)，C 为由树导出的方差—协方差矩阵</li>
+<li>加权合并距离：d_ij = w·d^F_ij + (1−w)·d^P_ij</li>
+</ul>
+<p>（K 与 λ 的完整计算式需查原始文献；书中给出的是概念定义与取值范围。）</p>
+<p><strong>方法与 R 工具</strong></p>
+<p><code>ape</code>（<code>cophenetic.phylo</code>、<code>pic</code>、<code>vcv.phylo</code>）、<code>caper</code>（<code>pgls</code>、<code>crunch</code>）、<code>picante</code>（<code>phylosignal</code>、<code>ses.mpd</code>、<code>ses.mntd</code>、<code>pd</code>）、<code>phytools</code>（<code>phylosig</code>、<code>fitContinuous</code>）、<code>geiger</code>（BM/OU/EB 模型比较）、<code>adephylo</code>（<code>orthogram</code>）、<code>nlme</code>／<code>MCMCglmm</code>（<code>corBrownian</code>、<code>corPagel</code>）。</p>
+<p><strong>易错点</strong></p>
+<ol>
+<li>把 PIC 结果当“真实关系”、原始值当“虚假关系”——它换的是尺度，不是去噪。</li>
+<li>性状与系统发育共线：所测性状高度保守时，二者同时入模的“独立效应”几乎不可识别。</li>
+<li>K 与 λ 的单值化风险，且对树的不确定性与分支长度误差敏感。</li>
+<li>插补的隐性假定会人为压缩方差，进而低估 FD、扭曲 CWM。</li>
+</ol>
+<blockquote>
+<p><strong>昆虫研究接口</strong>：昆虫体长、翅长往往较保守，而食性、寄主范围、化性高度易变；用 PD 替代 FD 之前须按性状、按阶元分别估计 K 或 λ。DNA 条形码树多为未时间校准的拓扑树，K 与 λ 的绝对值不宜跨类群比较。</p>
+</blockquote>
+<h2 id="s15-第-9-章-性状对生态系统过程与服务的影响">第 9 章 性状对生态系统过程与服务的影响（Effects of Traits on Ecosystem Processes and Services）</h2>
+<p><strong>一句话主旨</strong>：响应性状决定“谁能在此”，效应性状决定“在此者做了什么”；只有把两者及其连接机制显式刻画，才能在生物多样性丧失与全球变化下预测生态系统过程与服务的走向。</p>
+<p><strong>核心要点</strong></p>
+<ol>
+<li>
+<p><strong>响应与效应不等价。</strong> 二者并非互斥，一个性状可兼具双重角色；但<strong>绝不能想当然地假定响应性状即效应性状</strong>。植物中双重角色较常见（叶氮含量、叶干物质含量既决定响应，又通过光合与分解影响生态系统）；动物中则常解耦：失水速率影响适合度却不影响分解，腐食者的取食速率影响分解却无助于抗旱。二者的连接方式决定“组成变化→功能变化”的可预测性，可用相关、结构方程模型或受控实验评估。</p>
+</li>
+<li>
+<p><strong>效应性状是多对多的“束”。</strong> 同一过程往往不由单一性状控制，而由一组效应性状共同控制；一些关键性状同时参与多个过程与服务，形成功能与性状的“束”。更机理化的表述是<strong>慢—快连续体</strong>：慢生长型物种组织养分浓度低、养分保持效率高、防御强、凋落物质量低，导致生产效率低、饲草品质低、分解慢、土壤碳积累高；快生长型相反。群落沿该谱移动会连带改变多项服务——由慢生种转向快生种会提高食物品质、加快分解，同时降低碳封存。</p>
+</li>
+<li>
+<p><strong>两大假说。</strong> <strong>质量比假说</strong>（Grime）：物种对过程的效应与其相对多度成正比，故 CWM 应预测过程速率。<strong>互补假说</strong>（Tilman）：共存物种的性状差异产生非加性效应，故 FD 应预测过程。FD 还可通过不同物种对时间波动的差异化响应降低同步性、提高稳定性（保险效应）。经验证据相当分歧：多项综述认为优势度（质量比）的解释力普遍强于互补，但也有干旱区研究发现性状对比明显的物种能共同利用更多样资源、最大化多项土壤功能。分歧的部分原因在分析不一致：性状是否按多度加权、非生物与生物预测项如何筛选。</p>
+</li>
+<li>
+<p><strong>CWM 与 FD 在数学上不独立。</strong> 这是本章最锋利的一节。以固氮能力为例：全部物种都固氮时 CWM 最高而 FD 为 0；全部不固氮时 CWM 最低而 FD 亦为 0；一半固氮一半不固氮时 FD 最大、CWM 居中。故 <strong>FD 与 CWM 呈单峰关系</strong>，CWM 处于两端时不可能有高 FD。两个非独立变量的相对效应，经典统计难以胜任。而传统 BEF 实验也解决不了：它们从物种库随机抽物种构建丰富度梯度，不考虑入选物种的性状值，于是 CWM 与 FD 随丰富度同步变动。</p>
+</li>
+<li>
+<p><strong>准正交设计。</strong> 解法是：先枚举物种库中所有可能的物种组合，计算各组合的（CWM, FD）并在平面上作图（上界呈驼峰形），再在其中选取低—低、低—高、高—高、高—低四个准正交区域，各区域随机选若干组合，同时尽量控制总生物量、总密度与物种丰富度。这一设计已被用于等足类介子实验（以凋落物消耗率为关键效应性状）与简化凋落物袋实验。<strong>对昆虫研究这是可直接照搬的方法</strong>：昆虫群落在网箱与微宇宙中可人工组装，实现 CWM 与 FD 的正交比植物更容易。</p>
+</li>
+<li>
+<p><strong>Loreau–Hector 加性拆分及其争议。</strong> 净多样性效应 = 选择效应 + 互补效应。原假设是混合的功能表现等于各组分单种表现的加权平均，观测值与期望之差即净效应。优点是有绝对量度，便于比较各分量。批评是：中性期望未考虑非线性多度—功能关系，且部分“超产”只是共存的自然结果，故加性拆分可能高估多样性的正效应。实践中若要把两分量对应到功能指标，一般假设 CWM 对应选择效应、FD 对应互补效应，但文献结果混杂——有实验发现仅 CWM 取食率显著解释叶片质量损失，而 FDiv 与物种丰富度均不显著。</p>
+</li>
+<li>
+<p><strong>响应—效应框架与一个被忽略的漏洞。</strong> 框架的核心逻辑是：若响应性状与效应性状存在联系，则胁迫对生态系统过程的影响可直接推断。三种情形：二者无联系（无法推断）、二者同一（直接传导）、二者通过权衡相关。书中用叶氮含量串起整条链：高降水→矿化增强→叶氮升高→植食者更偏好→植食增强→生产力下降。同时指出两个漏洞：① 响应与效应也可能完全脱钩（蚯蚓的耐旱性与体型关系不强，而与其垂直分布有关，但其生物扰动效应却随体型增强）；② 完全变态昆虫存在<strong>个体发育生态位转移</strong>（幼虫与成虫食性、生境不同），在性状途径中常被忽略，却可实质影响过程。</p>
+</li>
+<li>
+<p><strong>框架的适用边界。</strong> 应用价值仍在争论：尚不能确定它适用于哪类胁迫、哪类模式生物与哪类过程，因而难以作为通用预测工具。一个开放问题是：效应性状是否、以及在多大程度上反过来影响响应性状，从而间接影响适合度。</p>
+</li>
+</ol>
+<p><strong>关键定义</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>中文术语</th>
+<th>English</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>效应性状</td>
+<td>effect trait</td>
+<td>影响生态系统过程或上一营养级的性状</td>
+</tr>
+<tr>
+<td>质量比假说</td>
+<td>mass ratio hypothesis</td>
+<td>效应与相对多度成正比，CWM 应预测过程</td>
+</tr>
+<tr>
+<td>互补假说</td>
+<td>complementarity hypothesis</td>
+<td>性状差异产生非加性效应，FD 应预测过程</td>
+</tr>
+<tr>
+<td>净多样性效应</td>
+<td>net diversity effect</td>
+<td>混合观测值与单种加权平均之差</td>
+</tr>
+<tr>
+<td>选择效应／互补效应</td>
+<td>selection / complementarity effect</td>
+<td>源于优势种贡献／源于正向种间互作的部分</td>
+</tr>
+<tr>
+<td>慢—快连续体</td>
+<td>slow–fast continuum</td>
+<td>从资源保守到资源获取的性状谱，连带决定多项过程</td>
+</tr>
+<tr>
+<td>个体发育生态位转移</td>
+<td>ontogenetic niche shift</td>
+<td>发育过程中食性或生境转变</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>关键公式</strong></p>
+<ul>
+<li>净多样性效应 = 选择效应 + 互补效应（选择效应 ≈ N·cov(ΔRY, M)，互补效应 ≈ N·ΔRȲ·M̄；完整式见 Loreau &amp; Hector 2001）</li>
+<li>CWM = Σ p_i x_i；Rao Q = ΣΣ p_i p_j d_ij</li>
+<li>准正交设计（算法而非公式）：枚举组合 → 计算 (CWM, FD) → 在四个象限各取若干组合 → 控制总生物量与丰富度</li>
+</ul>
+<p><strong>方法与 R 工具</strong></p>
+<p><code>FD::dbFD</code>（同时给出 CWM 与 FD，便于检验两条假说）；<code>vegan::varpart</code>（方差分解，分离非生物、CWM、FD 的贡献）；<code>lavaan</code>／<code>piecewiseSEM</code>（检验响应→组成→效应→过程的因果链）；<code>ade4::rlq</code>、<code>fourthcorner</code>；<code>lme4</code>（混合模型，须同时纳入非生物协变量）。</p>
+<p><strong>易错点</strong></p>
+<ol>
+<li>把“多样性效应”与“组成（质量比）效应”混为一谈：随机组装实验中丰富度、CWM、FD 同步变动，所谓多样性效应可能只是抽样效应。</li>
+<li>CWM 与 FD 共线导致“两个都显著、都无法解释”，回归中出现方差膨胀与符号翻转。</li>
+<li>未经检验就假定响应性状即效应性状——这在动物中常不成立。</li>
+<li>现有数据库对“效应性状”（取食率、上口强度、生物扰动能力）覆盖远不如响应性状。</li>
+</ol>
+<blockquote>
+<p><strong>昆虫研究接口</strong>：本章为昆虫研究提供了三个可直接落地的抓手——① 用网箱／微宇宙做 CWM×FD 准正交组装实验；② 用“植物性状—昆虫性状—过程”的三段式结构方程替代两两相关；③ 按虫态分别定义响应与效应性状，否则 CWM 的含义会被稀释。</p>
+</blockquote>
+<h2 id="s16-第-10-章-跨营养级的响应与效应性状">第 10 章 跨营养级的响应与效应性状（Response and Effect Traits across Trophic Levels）</h2>
+<p><strong>一句话主旨</strong>：把响应—效应框架从单一营养级扩展到多营养级，用“营养级响应性状—营养级效应性状”这对概念，解释物种互作如何把环境变化传导为生态系统功能变化。</p>
+<p><strong>核心要点</strong></p>
+<ol>
+<li>
+<p><strong>为什么必须跨营养级。</strong> 多数生态系统过程由不同营养级共同完成：分解与养分矿化同时依赖植物、微生物与土壤动物的性状；授粉、生物防治、水净化等服务都由跨营养级的多性状组合支撑。有研究发现，在植物性状之外加入微生物功能性状，可显著提高对土壤有机质、潜在氮矿化与潜在氮淋失的解释力。更关键的是<strong>错配</strong>：不同营养级的生物学差异极大（固着与移动、变温与恒温），对同一环境变化的敏感性与扩散能力不同。经典案例是春季增温使冬蛾卵提前孵化、与树木芽萌发错开，幼虫饥饿进而降低鸟类繁殖——三层营养级的时间耦合被拆解，连带的生物防治服务也受损。</p>
+</li>
+<li>
+<p><strong>框架的构造。</strong> 每一营养级通过<strong>环境响应性状（ERT）</strong>响应外源驱动；较低营养级通过<strong>营养级效应性状（TET）</strong>影响较高营养级，后者以<strong>营养级响应性状（TRT）</strong>感知；两个营养级又各自通过<strong>环境效应性状（EET）</strong>影响生态系统功能。框架可增删营养级，取决于所关心的驱动与功能。其最大简化是<strong>不需要量化物种对物种的取食关系</strong>，只计算各“隔室”的群落加权均值与功能多样性；代价是丢失食物网的联结结构，可能误判稳定性。</p>
+</li>
+<li>
+<p><strong>给框架“加数字”。</strong> 有研究以“植物—蝗虫—生产力”为案例做了首个定量操作化，四步为：筛选对管理方式显著响应的 ERT；用冗余分析选出决定消费者性状组成的植物 TET，再逐个性状检验消费者的 TRT；检验直接作用于生产力的 EET；最后识别同时“响应且效应”的性状。结构方程模型进一步分解路径：某一叶性状对生产力的直接效应为负，经消费者体重产生的间接效应为 0.40×(−0.47) = −0.19，总效应达 −0.77，<strong>强于只看植物群落的估计</strong>。</p>
+</li>
+<li>
+<p><strong>种内变异与营养级联。</strong> 框架多关注种间差异，但种内变异可通过行为可塑性、表型可塑性与快速进化改变互作结果。蝗虫在捕食风险下从偏好植物转向更具防护的植物，进而改变植物多样性、生产力与氮矿化；高捕食压力下的鱼类种群向早熟、小体型演化，其排泄输入的氮磷近乎翻倍，显著提高初级生产力。这提示框架中应纳入第 6 章的种内变异指标。</p>
+</li>
+<li>
+<p><strong>互作网络中的两类性状。</strong> <strong>匹配性状</strong>决定互作概率与网络拓扑，包括形态（果径与口裂、花冠与体型、叶片与上颚）、化学（果实营养成分、防御物质）与物候（花期与活动期）三类；<strong>质量性状</strong>决定单次互作的效益，如蜂类体型与每次访花的沉积花粉量正相关。网络把三个顺序过程串起来：环境过滤决定物种存在与多度（响应性状）→ 匹配性状决定谁与谁连接（由此产生<strong>禁用链接</strong>）→ 数量（匹配）× 质量（质量性状）决定物种的功能重要性。</p>
+</li>
+<li>
+<p><strong>网络结构决定“谁先死、后果多大”。</strong> 物种丧失顺序由响应性状决定，后果由“响应—匹配—质量”三者的相关性决定。若响应性状与效应性状负相关，物种丧失将强烈冲击功能：大型食果鸟更易因土地利用与狩猎灭绝，而体型又正相关于果实移除量与长距离传播，故在<strong>嵌套网络</strong>中大型广食性鸟类一旦丧失，影响会被放大；<strong>模块化网络</strong>则可被冗余与互补缓冲。相反，大型蜂对破碎化更耐受且授粉效率更高，小蜂灭绝对群落授粉率影响有限。</p>
+</li>
+</ol>
+<p><strong>关键定义</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>中文术语</th>
+<th>English</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>环境响应性状</td>
+<td>ERT</td>
+<td>物种对环境驱动（气候、管理、资源）作出响应的性状</td>
+</tr>
+<tr>
+<td>营养级效应性状</td>
+<td>TET</td>
+<td>一个营养级用以影响另一营养级的性状（花冠深度、猎物体壁硬度）</td>
+</tr>
+<tr>
+<td>营养级响应性状</td>
+<td>TRT</td>
+<td>一个营养级感知另一营养级的性状（口器长度、咬合力）</td>
+</tr>
+<tr>
+<td>环境效应性状</td>
+<td>EET</td>
+<td>直接改变生态系统过程（生产力、分解）的性状</td>
+</tr>
+<tr>
+<td>匹配性状／质量性状</td>
+<td>matching / quality trait</td>
+<td>决定互作是否发生／决定单次互作效益</td>
+</tr>
+<tr>
+<td>禁用链接</td>
+<td>forbidden link</td>
+<td>因性状不匹配而不可能发生的互作</td>
+</tr>
+<tr>
+<td>嵌套／模块化网络</td>
+<td>nested / modular network</td>
+<td>专性种链接是广食种链接的子集／网络分为相对独立模块</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>关键判据</strong>（本章无闭式公式）</p>
+<p>间接效应 = 路径系数之积；总效应 = 直接 + 间接。功能重要性 ∝ 互作数量（匹配性状）× 单次互作质量（质量性状）。稳定性：响应与效应／质量性状负相关 → 丧失冲击大；嵌套放大冲击，模块化缓冲冲击。</p>
+<p><strong>方法与 R 工具</strong></p>
+<p>CWM 与 Rao 二次熵（把性状上推到群落隔室）；<code>vegan::rda</code>（筛选哪组 TET 决定消费者性状组合）；<code>lavaan</code>／<code>piecewiseSEM</code>（路径分解）；<code>bipartite</code>（嵌套度、模块度）；分子食性标记与 DNA 条形码（解决“谁吃谁”难观测的问题）。</p>
+<p><strong>易错点</strong></p>
+<ol>
+<li>“响应”或“效应”不是性状的固有标签，而取决于外源驱动首先作用于哪个营养级。</li>
+<li>把物种按营养级打包虽绕开了互作量化，却抹掉了食物网的联结度、不对称性与稳定性。</li>
+<li>因果方向受共演化塑造，匹配性状往往互为因果，SEM 结果依赖先验路径设定，不能当因果发现。</li>
+<li>不能仅凭“大体型更易灭绝”外推功能损失，网络类型会放大或缓冲后果。</li>
+</ol>
+<blockquote>
+<p><strong>昆虫研究接口</strong>：取食互作应优先用<strong>机理匹配性状</strong>而非体型比——有研究显示捕食者咬合力与猎物体壁硬度的比值，比捕食者—猎物体型比更能解释配对互作。这一逻辑可直接迁移到“口器—寄主组织硬度”“产卵器长度—寄主结构”。</p>
+</blockquote>
+<h2 id="s17-第-11-章-性状抽样策略">第 11 章 性状抽样策略（Trait Sampling Strategies）</h2>
+<p><strong>一句话主旨</strong>：性状抽样没有普适最优解，本质是在有限工作量下，按研究问题在“物种覆盖、环境覆盖、种内重复”三者间做显式取舍，并用准确度与精确度两把尺子评估取舍的代价。</p>
+<p><strong>核心要点</strong></p>
+<ol>
+<li>
+<p><strong>“雄心勃勃的导师”练习。</strong> 设定为 8 个海拔带、每带 5 个样方、区域 150 种、每样方约 20 种、每带约 30 种，单个体测量约 20 分钟。六种策略的工作量为：“到处都采”8000 个体（约 2700 人时）；“按环境级”2400（约 800 人时）；“按环境级的优势种”800（约 270 人时，但可能只覆盖 150 种中的约 40 种）；“固定物种”1500（约 500 人时）；“按环境级减量”1200（约 400 人时）；“少而广”880（约 300 人时）。经验产能是 4 人团队每天约 100–150 个体。</p>
+</li>
+<li>
+<p><strong>准确度与精确度必须分开。</strong> 准确度是估计值接近真值的程度，精确度是重复测量之间的集中程度，二者独立。在异地产区测很多个体，可得高精确度但低准确度；只在本地测少量个体，准确度尚可而精确度不足。核心推论：<strong>本地测量消除系统性偏差，增加个体数缩小随机误差；增加样本量不能修复选错总体的偏差</strong>。</p>
+</li>
+<li>
+<p><strong>梯度长度决定种内变异的相对重要性。</strong> 梯度越长、环境异质性越大，两端群落物种组成越不同，种间差异主导群落功能差异——此时“每物种一个固定值”的策略越安全；梯度越短（如局域施肥实验），物种周转小，群落功能变化主要来自同种个体的性状调整，<strong>必须测种内变异</strong>。实证上：全球尺度对四万余种植物采用每种一个固定值；而在干旱梯度上，忽略种内变异对叶面积、叶厚可接受，对比叶面积与株高则不可接受。</p>
+</li>
+<li>
+<p><strong>多度、缺失值与指标敏感性。</strong> CWM 对缺失数据的稳健性取决于多度分布。经验建议是至少覆盖群落总多度 80% 的物种，但该阈值随类群与数据集变化。不含多度权重的指数（如功能丰富度 FRic）比含权重的指数（Rao、FDis）对缺失值更敏感；对极端值敏感的指数同样对缺失值敏感。物种丰富的系统中优势种多度占比低，“物种无关”抽样反而高效；在少数种占优的草地，按多度多采优势种更优。</p>
+</li>
+<li>
+<p><strong>物种无关抽样（taxon-free）。</strong> 随机采集个体、不依赖物种鉴定，可估计群落均值、性状范围、功能空间占据与 β 性状多样性；成本低、对分类学训练要求低。代价是放弃一切与物种身份相关的问题（共存、冗余、独特性），数据也难以进入公共数据库。</p>
+</li>
+<li>
+<p><strong>决策流程而非决策表。</strong> 书中最后给出决策流程图：从“是否有数据库数据—数据是否完整—能否插补—空间尺度—物种周转—是否关心种内变异—物种是否丰富—是否偏好优势种”逐层分支到具体策略，但反复强调不可盲目照搬——因为已有研究显示，最优策略在不同系统间可以完全相反。</p>
+</li>
+</ol>
+<p><strong>关键定义</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>中文术语</th>
+<th>English</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>准确度／精确度</td>
+<td>accuracy / precision</td>
+<td>偏离真值的程度（系统偏差）／重复间的离散程度（随机误差）</td>
+</tr>
+<tr>
+<td>固定物种策略</td>
+<td>fixed species strategy</td>
+<td>每物种只在其最丰富的一个环境级采样，性状视为固定</td>
+</tr>
+<tr>
+<td>按环境级策略</td>
+<td>by environmental levels</td>
+<td>每个环境级内对每物种采样，保留跨环境变异</td>
+</tr>
+<tr>
+<td>少而广策略</td>
+<td>more for less</td>
+<td>优势种多测、稀有种少测的混合设计</td>
+</tr>
+<tr>
+<td>物种无关抽样</td>
+<td>taxon-free sampling</td>
+<td>不依赖物种身份、随机采集个体</td>
+</tr>
+<tr>
+<td>前瞻抽样</td>
+<td>prospective sampling</td>
+<td>先在梯度极端处试采，评估周转与变异后再定方案</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>关键判据</strong></p>
+<p>工作量 ≈ 物种数 × 环境级数 × 每种个体数 × 单个体耗时。种内变异占比 wITV = 种内方差 / 总方差（草地数据显示株高、叶面积、比叶面积的 wITV 约为 33%、29%、37%）。缺失值经验阈值：覆盖群落总多度的 80%。</p>
+<p><strong>方法与 R 工具</strong></p>
+<p><code>traitor</code> 包（诊断各群落性状覆盖比例，提示补采哪些物种最能提升估计质量）；方差分解（判断是否需要加大种内重复）；DCA 第一轴长度（梯度长度代理）；准全采样 → 模拟各策略 → 比较偏差与方差（“校准”框架）。</p>
+<p><strong>易错点</strong></p>
+<ol>
+<li>“覆盖换精度”：为在更多环境级保留种内信息而削减每格个体数，单格均值几乎不可信。</li>
+<li>“合并换覆盖”：把异境个体值赋给全梯度，在短梯度或大种内变异时产生系统性偏差。</li>
+<li>数据库性状的“高精度陷阱”：在错误气候带大量测量，只得到围绕错误均值的窄分布。</li>
+<li>80% 阈值不是定律，取决于指数类型、类群与群落结构。</li>
+</ol>
+<blockquote>
+<p><strong>昆虫研究接口</strong>：昆虫的测量成本结构与植物相反——体长、翅长等形态性状测量极快，限制主要来自<strong>采样与鉴定</strong>，因此在同等工时下可大幅提高个体数，或采用分子条形码 + 物种无关策略覆盖更多个体。</p>
+</blockquote>
+<h2 id="s18-第-12-章-应用性状生态学">第 12 章 应用性状生态学（Applied Trait-Based Ecology）</h2>
+<p><strong>一句话主旨</strong>：性状途径把基础理论转译为可操作的工具——用功能指标补充物种指标做生物监测，用响应／效应性状设计农业、城市绿色基础设施与恢复方案，并用“做什么”而非“从哪里来”判断外来种影响。</p>
+<p><strong>核心要点</strong></p>
+<ol>
+<li>
+<p><strong>生物监测的驱动强度分级。</strong> 低强度驱动先影响个体生理表现，只留下<strong>种内性状信号</strong>（如叶面积与边材面积比下降指示水分可获得性降低），此时种内性状指标最敏感；强度增加使敏感种多度先降，物种丰富度尚不变，但 CWM 与功能多样性已经移动；高强度才导致物种丧失，分类学指标才显著。这解释了为什么<strong>性状指标能在“尚未死物种”的阶段提前报警</strong>，也说明功能指标应作为分类学指标的补充而非替代。</p>
+</li>
+<li>
+<p><strong>两类指标的互补性。</strong> 功能指标可跨地点、跨区系泛化（“株高增加”指示养分负荷上升或干扰减弱），但不能告诉管理者“哪一种受威胁物种会消失”；分类学、功能与系统发育多样性在空间上常不匹配，只用一类指标会导致保护决策偏差。已成熟的工具如草地监测系统 Herb'type©，用 5 个功能类群与 6 个性状预测生产力、发育节律与营养价值。</p>
+</li>
+<li>
+<p><strong>农业系统：驯化综合征与两个模块。</strong> 驯化对性状的选择不是独立的：选择短生育期会连带选择高资源获取性状，形成<strong>驯化综合征</strong>，并导致栽培品种残体分解更快、养分循环更“漏”。有框架把响应—效应思路扩为“生物物理模块 + 决策模块”：前者同时包含栽培种（计划生物多样性）与自生种（伴生生物多样性），后者描述农户依据产量目标、市场、社会文化与技术知识选择物种。<strong>杂草并非只有负面</strong>：高生长速率、一年生、R 策略的杂草易逃逸除草剂；早期叶面积与株高差异可预测竞争强度与减产；而花冠长度、报酬类型与花期又为传粉者与天敌提供资源，可能抵消竞争损失。</p>
+</li>
+<li>
+<p><strong>城市绿色基础设施。</strong> 多功能性来自物种性状差异：城市树木的冠层密度、叶片寿命与水分利用策略决定空气污染缓解效果，繁殖性状决定花粉致敏性；雨水生物滤池中，最长根长、扎根深度、总根长与根量配合高生长速率决定氮磷去除；生物滤池随时间<strong>物种丰富度下降而功能多样性不降</strong>，说明初始配置具有功能冗余；功能多样性提升还能增强对不同污染物的滞留。</p>
+</li>
+<li>
+<p><strong>以功能为目标的恢复。</strong> 传统恢复以历史参照的物种组成为目标，但在气候、CO₂ 与碳库均已改变的背景下，历史参照的适用性受质疑。书中区分<strong>响应型目标</strong>（构建能应对未来变化的韧性群落，强调功能与系统发育多样性、景观连通性与扩散性状）与<strong>主动型目标</strong>（直接减缓变化原因，如碳封存）。理论可转译为设计规则：用限制相似性选择与入侵者功能相近的本地种，或用竞争层级理论选择高竞争力本地种；用保险假说提高响应多样性；用质量比与多样性假说分别管理功能恒等与功能多样性。多性状、多指标同时达标很难，可用最大熵模型或性状空间模型把“性状目标”反解为物种多度组合。</p>
+</li>
+<li>
+<p><strong>外来种：乘客还是驱动者？</strong> 外来种可能只是干扰后的“乘客”；经典框架只看入侵者多度与单株效应，无法回答“入侵者带来的是同样的性状，还是改变了效应性状组成”。已有证据显示分解速率可由性状而非“外来／本地”身份预测，且外来种只有在多度足以改变 CWM 或功能多样性时才影响过程。结论是应“看它是谁、做什么”；但生物地理来源不可全然忽略——新区域的天敌与土壤反馈不同。扩散性状还可能发生<strong>失控进化</strong>：扩张前沿个体相对腿长或冠毛直径更大。</p>
+</li>
+<li>
+<p><strong>生态素养。</strong> 作者认为功能生态学概念在决策者、甚至生物学家与农学家中普及不足，教材缺位是性状途径进入环境政策的主要障碍之一。</p>
+</li>
+</ol>
+<p><strong>关键定义</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>中文术语</th>
+<th>English</th>
+<th>释义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生物监测</td>
+<td>biomonitoring</td>
+<td>用生物及其性状跟踪生态系统状态</td>
+</tr>
+<tr>
+<td>功能指标</td>
+<td>functional indicator</td>
+<td>基于性状或功能多样性的监测指标</td>
+</tr>
+<tr>
+<td>计划／伴生生物多样性</td>
+<td>planned / associated biodiversity</td>
+<td>农户有意种植的物种／农田中自发的物种</td>
+</tr>
+<tr>
+<td>驯化综合征</td>
+<td>domestication syndrome</td>
+<td>对某一性状的选择连带改变一组相关性状</td>
+</tr>
+<tr>
+<td>基于自然的解决方案</td>
+<td>nature-based solutions (NbS)</td>
+<td>以自然要素为手段提供人类福祉的伞形概念</td>
+</tr>
+<tr>
+<td>响应型／主动型恢复目标</td>
+<td>resilience / mitigation targets</td>
+<td>提升韧性／直接减缓变化原因</td>
+</tr>
+<tr>
+<td>乘客假说</td>
+<td>passenger hypothesis</td>
+<td>外来种是干扰后的受益者而非驱动者</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>关键判据</strong></p>
+<p>监测指标选择（定性分级）：低强度驱动 → 种内性状指标；中强度 → 群落性状指标（CWM、FD）；高强度 → 分类学指标。外来种影响判据：影响 ≠ 多度 × 单株效应，只有当入侵者改变 CWM 或 FD 时才可能改变过程。功能冗余判据：物种丰富度下降而功能多样性不下降 → 存在冗余，服务可维持。</p>
+<p><strong>方法与 R 工具</strong></p>
+<p>性状—服务递进模型（非生物因子 → CWM → FD → 物种特异效应）；<code>maxent</code>／CATS（由性状约束反解相对多度）；性状空间模型（可纳入种内变异）；<code>FD</code>、<code>vegan</code> 常规流程。</p>
+<p><strong>易错点</strong></p>
+<ol>
+<li>功能指标不能替代分类学指标：它擅长回答“功能是否改变”，不擅长回答“哪个物种将消失”。</li>
+<li>性状—环境关系跨区域不通用：放牧在干旱区促进一年生植物，而湿温带一年生种库贫乏，“寿命”不能当普适预测因子。</li>
+<li>外来种影响既不能只看来源，也不能完全无视来源。</li>
+<li>NbS 概念泛化，若无功能性状与服务的量化，“多功能性”只是宣称。</li>
+</ol>
+<blockquote>
+<p><strong>昆虫研究接口</strong>：EPT（蜉蝣目—襀翅目—毛翅目）作为水质指示，本质是“敏感性状在高级阶元上保守”，因而可跨区系使用；若进一步测呼吸方式、摄食功能群、生活史周期与游泳能力，可把“指示种名单”升级为可跨区比较的功能指标，并捕捉低强度污染的早期信号。</p>
+</blockquote>
+<h1 id="s19-第二部分-面向昆虫功能性状研究的迁移指南">第二部分 面向昆虫功能性状研究的迁移指南</h1>
+<blockquote>
+<p>本部分不是原书内容的翻译，而是把书中的概念—指标—工具链条，转接到昆虫（尤其是陆生昆虫与水生底栖昆虫）研究上的操作性方案。凡属笔者推断而非原书观点之处，均以「〔推断〕」标出。</p>
+</blockquote>
+<h2 id="s20-13-为什么昆虫不能直接套用植物性状体系">13 为什么昆虫不能直接套用植物性状体系</h2>
+<p>原书的示例与多数经典案例以植物为主体：比叶面积（SLA）、叶干物质含量（LDMC）、种子质量、株高。这套体系能成立，依赖三个隐含前提：</p>
+<ol>
+<li><strong>固着生活</strong>——资源获取位置固定，因此叶片与根的形态可以直接代表“获取资源的策略”；</li>
+<li><strong>构件模块性</strong>——叶片、细根是可重复的模块，可以标准化为“每单位质量”的比率（比叶面积、比根长），从而消除体型影响；</li>
+<li><strong>多度加权即功能贡献</strong>——群落中某一物种的多度，近似等于它在生物量或资源通量中的份额。</li>
+</ol>
+<p>昆虫三条都不满足，于是产生三处系统性错位：</p>
+<p><strong>（1）运动本身就是性状。</strong> 植物靠形态在原地“等待”资源，昆虫靠运动“寻找”资源。因此翅长、翅载荷、腿长、扩散行为不是附属特征，而是决定资源获取速率、避敌能力与定殖能力的核心功能维度。原书第 4 章把“性状—环境关系”处理为过滤过程，在昆虫中这一过滤首先发生在<strong>迁移能力</strong>上：一个斑块即便条件适宜，也只有扩散能力足够的物种能到达。</p>
+<p><strong>（2）性状的载体随虫态切换。</strong> 完全变态昆虫的幼虫与成虫占据不同生境、取食不同食物、承受不同选择压力（如蜻蜓幼虫水生捕食、成虫陆生捕食；蛾类幼虫植食、成虫仅取食花蜜或不取食）。因此昆虫性状必须显式标注<strong>虫态</strong>，否则“物种性状”在生物学上不成立。这是原书未展开、但迁移中最容易出错的一点。</p>
+<p><strong>（3）体型是“超级性状”。</strong> 昆虫体长跨越约三个数量级（0.1 mm 的缨小蜂到 15 cm 的竹节虫），而体型几乎与代谢率、世代时间、扩散距离、食谱宽度、捕食者-猎物体型比全部相关。体型强共线意味着：把体长与一系列形态性状一起投入 Gower 距离聚类，聚类结果往往只是“体型排序”的马甲。原书第 3 章对 Gower 距离缺陷的讨论在此处格外致命。</p>
+<p>由此得到三条迁移原则：</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>原则</th>
+<th>含义</th>
+<th>操作后果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>功能对应原则</td>
+<td>每个性状必须显式挂在“响应（对环境）或效应（对生态系统/服务）”的链条上</td>
+<td>建立 trait → function → service 的因果图，删除“看起来有趣但无下游”的性状</td>
+</tr>
+<tr>
+<td>尺度匹配原则</td>
+<td>个体性状、种群性状均值、群落加权指标分属三个尺度，不可混用</td>
+<td>明确分析单元是个体、物种还是群落；CWM 的权重必须与采样方法一致</td>
+</tr>
+<tr>
+<td>可测性原则</td>
+<td>野外可批量、可重复、有协议</td>
+<td>优先选可在体视显微镜下 2 分钟内完成测量的性状；放弃需要活体行为实验的性状，除非子研究</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s21-14-昆虫功能性状清单">14 昆虫功能性状清单（响应 / 效应双栏）</h2>
+<p>下表按功能模块组织。<strong>响应性状</strong>回答“环境变化时谁留下、谁消失”；<strong>效应性状</strong>回答“留下的这些物种如何改变生态系统过程与服务”。同一性状常兼具两重身份，但分析时必须先指定角色，否则会出现循环论证（原书第 1.4 节、第 9.4 节反复强调的响应—效应框架）。</p>
+<h3 id="s22-14-1-体型与体况模块">14.1 体型与体况模块</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>性状</th>
+<th>单位／测量</th>
+<th>响应侧用途</th>
+<th>效应侧用途</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>体长（body length）</td>
+<td>mm，唇基（或头顶）至腹末，<strong>不含</strong>触角、尾须、产卵器</td>
+<td>对温度、湿度、干扰、土地利用的响应谱</td>
+<td>营养级位置、控害能力、生物量代理</td>
+<td>昆虫最通用的“通货”，但必须写清测量起止点</td>
+</tr>
+<tr>
+<td>干体重（dry mass）</td>
+<td>mg，60 ℃ 烘干 48 h</td>
+<td>与体长联合评估体况</td>
+<td>生物量、能量通量</td>
+<td>湿重变异大，不推荐用于跨研究比较</td>
+</tr>
+<tr>
+<td>体宽／体径（body width）</td>
+<td>mm，胸部最宽处</td>
+<td>土壤孔隙可通行性（土壤动物核心性状）</td>
+<td>土壤结构改造、孔隙占用</td>
+<td>对土壤昆虫比体长更有机制意义</td>
+</tr>
+<tr>
+<td>体况指数（body condition）</td>
+<td>体重对体长的 log-log 回归残差</td>
+<td>资源质量、寄主质量、胁迫史</td>
+<td>繁殖输出</td>
+<td>需要同种、同性、同虫态的大样本建立基准</td>
+</tr>
+<tr>
+<td>翅长／翅面积</td>
+<td>mm、mm²</td>
+<td>扩散与定殖潜力</td>
+<td>传粉效率（携粉表面）</td>
+<td>需注明是前翅还是全翅</td>
+</tr>
+</tbody>
+</table></div>
+<p>〔推断〕体型分析的一个实用折中：保留体长作为“体型轴”，其余形态性状一律取<strong>对体长的残差</strong>（size-corrected），再进入距离矩阵。这样既保留体型信息，又避免它垄断整个功能空间。</p>
+<h3 id="s23-14-2-运动与扩散模块">14.2 运动与扩散模块</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>性状</th>
+<th>单位／测量</th>
+<th>响应侧</th>
+<th>效应侧</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>翅型（wing morph）</td>
+<td>分类：长翅／短翅／无翅（翅二型）</td>
+<td>生境稳定性、片断化的指示；无翅型在稳定生境占优</td>
+<td>定殖速率、基因流</td>
+</tr>
+<tr>
+<td>翅载荷（wing loading）</td>
+<td>体重／翅面积（mg/mm²）</td>
+<td>飞行成本、对风与景观阻力的敏感性</td>
+<td>扩散距离、传粉活动范围</td>
+</tr>
+<tr>
+<td>后足腿节长／体长</td>
+<td>比值</td>
+<td>地表活动能力、耕作扰动耐受</td>
+<td>捕食搜索速率</td>
+</tr>
+<tr>
+<td>扩散能力分级</td>
+<td>有序分类（0–3 级），依文献与翅型赋值</td>
+<td>景观连通性响应的核心预测变量</td>
+<td>生物防治中的定殖速度</td>
+</tr>
+<tr>
+<td>活动节律</td>
+<td>昼行／夜行／晨昏</td>
+<td>对光污染、农药施用时间的暴露差异</td>
+<td>与花的物候匹配</td>
+</tr>
+<tr>
+<td>飞行肌发育状态</td>
+<td>解剖分级（具飞行肌／组织解离）</td>
+<td>迁飞与生殖的权衡（oogenesis-flight syndrome）</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="s24-14-3-生活史与物候模块">14.3 生活史与物候模块</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>性状</th>
+<th>单位／测量</th>
+<th>响应侧</th>
+<th>效应侧</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年世代数（voltinism）</td>
+<td>世代／年（1、2、多代）</td>
+<td>对积温变化、季节长度变化的敏感性</td>
+<td>种群增长速率、暴发潜力</td>
+</tr>
+<tr>
+<td>发育历期</td>
+<td>d（卵至成虫，恒温条件下）</td>
+<td>温度响应（积温模型参数）</td>
+<td>世代周转、资源消耗速率</td>
+</tr>
+<tr>
+<td>成虫寿命</td>
+<td>d</td>
+<td>胁迫耐受</td>
+<td>传粉／捕食的持续期</td>
+</tr>
+<tr>
+<td>越冬虫态</td>
+<td>卵／幼虫／蛹／成虫</td>
+<td>冬季极端事件的脆弱性</td>
+<td>—</td>
+</tr>
+<tr>
+<td>滞育类型</td>
+<td>无滞育／ facultative／obligate</td>
+<td>物候错配风险</td>
+<td>—</td>
+</tr>
+<tr>
+<td>发生期（首见日、峰值日）</td>
+<td>儒略日</td>
+<td>物候漂移的直接度量</td>
+<td>与寄主／蜜源植物的匹配度</td>
+</tr>
+<tr>
+<td>繁殖力（fecundity）</td>
+<td>抱卵量／单雌产卵量</td>
+<td>恢复力</td>
+<td>种群增长、害虫暴发</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="s25-14-4-取食与营养模块">14.4 取食与营养模块（昆虫研究的重心）</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>性状</th>
+<th>单位／测量</th>
+<th>响应侧</th>
+<th>效应侧</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>取食类群（guild）</td>
+<td>分类：植食／捕食／寄生／腐食／传粉／菌食</td>
+<td>资源可得性响应</td>
+<td>食物网位置、生态系统过程归属</td>
+</tr>
+<tr>
+<td>食性宽度（diet breadth）</td>
+<td>寄主科数、寄主种数或分级</td>
+<td>生境与寄主变化的缓冲能力</td>
+<td>食物网连接度、控害稳定性</td>
+</tr>
+<tr>
+<td>口器类型</td>
+<td>咀嚼／刺吸／舐吸／虹吸</td>
+<td>资源类型限制</td>
+<td>取食速率、对植物的损伤方式</td>
+</tr>
+<tr>
+<td>寄主专一性</td>
+<td>单食／寡食／多食</td>
+<td>生境片断化的灭绝风险</td>
+<td>专性传粉、专性天敌效能</td>
+</tr>
+<tr>
+<td>捕食者-猎物体型比</td>
+<td>log(捕食者体长／猎物平均体长)</td>
+<td>—</td>
+<td>控害能力最强的单个性状〔推断〕</td>
+</tr>
+<tr>
+<td>营养位置</td>
+<td>δ¹⁵N（‰）、C:N</td>
+<td>—</td>
+<td>食物链长度、生物放大</td>
+</tr>
+<tr>
+<td>产卵器长度</td>
+<td>mm</td>
+<td>寄主可利用范围</td>
+<td>寄生蜂的寄主体型匹配</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="s26-14-5-形态-防御与感觉模块">14.5 形态—防御与感觉模块</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>性状</th>
+<th>单位／测量</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>体色类型</td>
+<td>隐色／警戒色／拟态／金属色</td>
+<td>捕食压力响应；指示人为干扰</td>
+</tr>
+<tr>
+<td>骨化程度、体壁硬度</td>
+<td>分级 1–3</td>
+<td>防御投资、土壤穿透能力</td>
+</tr>
+<tr>
+<td>体表被毛／鳞片／蜡质</td>
+<td>有无、密度分级</td>
+<td>携粉能力、抗失水</td>
+</tr>
+<tr>
+<td>复眼大小／眼面数</td>
+<td>mm、个数</td>
+<td>光环境响应（洞穴、夜间、林下层）</td>
+</tr>
+<tr>
+<td>触角类型与相对长度</td>
+<td>类型 + 触角长／体长</td>
+<td>化学感知投资，寄生蜂寄主搜寻</td>
+</tr>
+<tr>
+<td>发声／发光器官</td>
+<td>有无</td>
+<td>通讯与配偶选择</td>
+</tr>
+</tbody>
+</table></div>
+<p>〔推断〕防御与感觉模块的性状在实测中最容易被跳过，但对“响应”侧解释力常常不低（例如体色与植被结构、复眼与光环境的对应），建议至少纳入 1–2 个，作为形态模块的代表。</p>
+<h2 id="s27-15-从-物种-性状-矩阵到群落指标-一条可执行流水线">15 从“物种 × 性状”矩阵到群落指标：一条可执行流水线</h2>
+<p>原书第 2、3、5、11 章合起来其实是一条流水线，但分散在各章。下面把它压成七步，并给出昆虫场景下的具体选择。</p>
+<h3 id="s28-步骤-1-先定角色-响应型-效应型-还是双型">步骤 1 先定角色：响应型、效应型，还是双型</h3>
+<p>同一批性状不能同时当自变量与因变量使用。若研究问题是“土地利用如何筛选甲虫群落”，性状是响应变量（因）；若问题是“天敌群落组成如何影响控害”，性状是效应变量（因）。<strong>两者都需要时，必须用不同的性状子集</strong>，或使用原书第 9.4 节的响应—效应联合框架显式建模。</p>
+<h3 id="s29-步骤-2-性状遴选-五个筛子">步骤 2 性状遴选：五个筛子</h3>
+<p>原书第 2.1–2.2 节给出的选择逻辑可归纳为五问：</p>
+<ol>
+<li><strong>功能关联</strong>：有明确机制证据把它连到目标过程吗？</li>
+<li><strong>变异</strong>：在研究对象集合内有足够变异（否则加权均值无信息）？</li>
+<li><strong>正交</strong>：与已选性状不强共线（昆虫中尤其要防体型）？</li>
+<li><strong>可测</strong>：有标准协议、可批量、误差可控？</li>
+<li><strong>可获取</strong>：文献／数据库能覆盖多大比例的物种？</li>
+</ol>
+<p>性状数目没有普适最优值。原书的态度是“够用即可”，实践中 5–8 个性状往往已能稳定刻画 60%–80% 的功能变异〔推断，需按数据集验证〕，超过 10 个后每增加一个性状带来的信息增量迅速下降，而缺失值问题急剧恶化。</p>
+<h3 id="s30-步骤-3-标准化与缺失值">步骤 3 标准化与缺失值</h3>
+<ul>
+<li>连续变量：体型类取对数（log₁₀），比率类可直接用；<strong>不要</strong>对全部性状无差别 z 标准化后混用分类变量。</li>
+<li>分类变量：Gower 距离可原生处理，无需哑变量化。</li>
+<li>缺失值：先报告缺失率与缺失机制（随机缺失／系统性缺失，例如稀有物种从不测量）。插补方法优先级：① 用同属均值 → ② 用系统发育信号插补（原书第 8.6.4 节）→ ③ 多重插补（mice）→ ④ 删除性状或物种。任何插补都必须做敏感性分析：插补前后主结论是否改变。</li>
+</ul>
+<h3 id="s31-步骤-4-距离与聚类">步骤 4 距离与聚类</h3>
+<pre><code class="language-r">library(cluster)
+# 混合类型性状矩阵 traits：数值型 + 因子型
+d &lt;- daisy(traits, metric = &quot;gower&quot;, stand = TRUE)
+# 聚类前先看功能空间：PCoA 需先补全缺失（Gower 不允许 NA 参与计算）
+pco &lt;- ade4::dudi.pco(ade4::quasieuclid(d), scannf = FALSE, nf = 4)
+pamx &lt;- pam(d, k = 4)
+silhouette(pamx)   # 用平均轮廓宽度选 k，而非凭经验
+</code></pre>
+<p>Gower 距离的三个已知缺陷（原书第 3.2.3 节）：① 对变量数目敏感，性状越多，单个性状权重越低；② 分类变量与连续变量的距离尺度不可通约；③ 缺失值会导致距离不可计算或被迫删除样本。昆虫数据里还有一个额外缺陷：<strong>体型主导</strong>。建议在聚类前用体型残差化，或直接改用 PCoA 前两轴做 k-means，把“功能空间位置”而非“原始距离”作为分组依据。</p>
+<h3 id="s32-步骤-5-群落加权均值与功能多样性">步骤 5 群落加权均值与功能多样性</h3>
+<pre><code class="language-r">library(FD)
+# a：样点 × 物种 多度矩阵；traits：物种 × 性状
+fd &lt;- dbFD(traits, a,
+           w.abun = TRUE,        # 按多度加权（若数据是生物量，改为 FALSE 并传入生物量矩阵）
+           stand.x = TRUE,
+           corr = &quot;cailliez&quot;,    # 性状数 &gt; PCoA 轴数时必需的校正
+           calc.CWM = TRUE,
+           calc.FDiv = TRUE)
+# fd$CWM 为群落加权均值；fd$FRic/FEve/FDiv/FDis 为四个功能多样性维度
+</code></pre>
+<p><strong>必须报告的三件事</strong>：权重用的是个体数还是生物量；PCoA 保留了几条轴（<code>dbFD</code> 的 <code>m</code> 参数）；是否做了 Cailliez 校正。这三项不写清楚，不同研究之间的 FRic 不可比。</p>
+<p>功能多样性指数对物种数的依赖是老问题。昆虫群落样本常包含大量单个体物种（singleton），会同时抬高 FRic 与降低估计稳定性。解决办法：① 用 SES（标准化效应量）对零模型做比较；② 用覆盖度标准化的稀疏化（Hill 数框架下的 q=0/1/2）；③ 明确报告物种数与个体数。</p>
+<h3 id="s33-步骤-6-与环境-景观变量连接">步骤 6 与环境／景观变量连接</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>适用问题</th>
+<th>昆虫场景示例</th>
+<th>R 工具</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第四角分析（fourth-corner）</td>
+<td>性状 × 环境 的交互显著性</td>
+<td>耕作强度 × 翅型 对甲虫多度的影响</td>
+<td><code>ade4::fourthcorner</code> + <code>randtest</code></td>
+</tr>
+<tr>
+<td>RLQ</td>
+<td>三张表联合：环境—物种—性状</td>
+<td>景观组成 → 蜂类群落 → 体型/吻长</td>
+<td><code>ade4::rlq</code> + <code>randtest.rlq</code></td>
+</tr>
+<tr>
+<td>性状-环境 GLMM</td>
+<td>个体或物种水平响应</td>
+<td>体长对温度的单体响应</td>
+<td><code>lme4::glmer</code></td>
+</tr>
+<tr>
+<td>群落指标回归</td>
+<td>CWM/FD 作为响应</td>
+<td>CWM 体长沿城市化梯度下降</td>
+<td><code>lm</code>/<code>glmmTMB</code></td>
+</tr>
+<tr>
+<td>系统发育信号</td>
+<td>性状是否保守</td>
+<td>食性在科间的保守性</td>
+<td><code>picante::phylosignal</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="s34-步骤-7-报告清单">步骤 7 报告清单</h3>
+<p>至少报告：性状定义与测量协议出处、单位、测量个体数（每物种）、物种数与个体数、缺失率与插补方法、距离度量与聚类算法、k 的选择依据、FD 计算的参数、R 与包的版本。原书第 11 章的核心立场是：<strong>抽样设计本身就是结论的一部分</strong>——不同抽样策略会造出不同的性状分布，从而造出不同的 CWM 与 FD。</p>
+<h2 id="s35-16-三大应用场景">16 三大应用场景</h2>
+<h3 id="s36-16-1-害虫-天敌系统与生物防治">16.1 害虫—天敌系统与生物防治</h3>
+<p>这是昆虫功能性状研究最成熟、也最容易出错的方向。原书第 9–10 章提供的响应—效应框架在这里可以直接落地：</p>
+<p><strong>核心逻辑链</strong>：</p>
+<pre><code>景观/农田管理（生境异质性、作物制度、农药）
+    ↓ 过滤（响应性状）
+天敌群落组成（谁在这里活下来）
+    ↓ 效应（效应性状）
+控害速率（捕食/寄生通量）
+    ↓
+害虫种群抑制 → 产量/损失
+</code></pre>
+<p><strong>响应侧性状（预测天敌能否定殖与维持）</strong></p>
+<ul>
+<li>翅载荷与翅型：决定跨越田块边界的成本；高翅载荷物种在简化景观中消失更快；</li>
+<li>体长：与最小可存活斑块面积、资源阈值的关联；</li>
+<li>越冬虫态与越冬场所：决定冬季农田管理（翻耕、秸秆移除）的杀伤强度；</li>
+<li>食性宽度：多食性天敌在猎物低谷期可依赖替代猎物，稳定性更高；</li>
+<li>生境宽度（habitat breadth）：边缘种 vs 内部种的核心区分。</li>
+</ul>
+<p><strong>效应侧性状（预测控害强度）</strong></p>
+<ul>
+<li>捕食者-猎物体型比：控害能力的首选性状。体型比过小则无法制服猎物，过大则捕食饱和、单位能量投入产出下降〔推断，机制来自最优觅食理论〕；</li>
+<li>搜寻行为类型（主动搜索／伏击）：主动型对斑块内猎物密度响应更快，伏击型对栖息结构依赖更强；</li>
+<li>寄主范围（寄生蜂）：寡食性寄生蜂的寄生率通常更稳定，但抗扰动能力更弱；</li>
+<li>产卵器长度与寄主体型：寄生成功的第一道物理门槛，也是“性状匹配”最干净的实证对象；</li>
+<li>世代时间与害虫世代的比值：决定数值响应能否跟上害虫增长。</li>
+</ul>
+<p><strong>可操作的群落指标</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>计算</th>
+<th>生态含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CWM 体长（天敌）</td>
+<td>多度加权平均体长</td>
+<td>群落平均控害体型档位</td>
+</tr>
+<tr>
+<td>体型比分布的分位数</td>
+<td>个体水平 log(捕食者/猎物) 的 10/50/90 分位</td>
+<td>功能冗余与互补</td>
+</tr>
+<tr>
+<td>天敌功能多样性（FRic、Rao Q）</td>
+<td>见 §15 步骤 5</td>
+<td>资源利用互补性，与控害稳定性正相关</td>
+</tr>
+<tr>
+<td>天敌-害虫性状重叠度</td>
+<td>两群性状空间的重叠体积</td>
+<td>攻击窗口大小</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>设计建议</strong>：田块尺度观测只能给出相关；要把 CWM 效应与 FD 效应分开，必须做<strong>受控组装实验</strong>（cage/mesocosm 中按设计组合物种，使 CWM 与 FD 正交），这正是原书第 9.3.1 节的方法，在昆虫中比植物更容易实现，因为昆虫群落可以在网箱中人工组装。</p>
+<p><strong>必须警惕的取样偏差</strong>：黄盘、马氏网、陷阱诱捕对体型与飞行能力有强选择性。用陷阱数据算出的 CWM 体长，反映的是“诱捕器的偏好 × 真实群落”，而不是群落本身。可行做法：① 多方法联用（陷阱 + 吸虫器 + 网扫）并分别报告；② 用已知效率的标记-重捕做校正；③ 只做样点间相对比较，不做绝对功能结构推断。</p>
+<h3 id="s37-16-2-传粉昆虫">16.2 传粉昆虫</h3>
+<p>传粉是“性状匹配”逻辑最清晰的生态系统服务，因为服务产出直接由形态匹配决定，而非由多度决定。</p>
+<p><strong>关键性状与匹配机制</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>性状</th>
+<th>匹配对象</th>
+<th>机制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>吻长（proboscis length）</td>
+<td>花冠管深度／花蜜位置</td>
+<td>物理可达性；吻长不足则无法取蜜，成为无效访花者</td>
+</tr>
+<tr>
+<td>体长／体重</td>
+<td>花药-柱头距离、花大小</td>
+<td>接触面积与携粉量</td>
+</tr>
+<tr>
+<td>体毛密度与分枝度</td>
+<td>花粉粒大小与表面纹饰</td>
+<td>携粉效率</td>
+</tr>
+<tr>
+<td>翅载荷</td>
+<td>访花机动性、飞行距离</td>
+<td>决定活动范围与斑块间连接</td>
+</tr>
+<tr>
+<td>巢址类型（土巢／空腔／茎髓）</td>
+<td>景观中巢址资源可得性</td>
+<td>巢址限制常比蜜源限制更紧</td>
+</tr>
+<tr>
+<td>活动季与日活动节律</td>
+<td>花期物候</td>
+<td>物候匹配／错配</td>
+</tr>
+<tr>
+<td>社会性程度</td>
+<td>群体资源需求</td>
+<td>社会性蜂对大规模连续花期的依赖</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>指标与模型</strong></p>
+<ul>
+<li>CWM 吻长：群落水平的“可达花深度”，与植物群落 CWM 花冠深度做匹配分析；</li>
+<li>功能多样性（FRic/FDis）：传粉功能互补性的代理；</li>
+<li>性状空间重叠度：传粉者性状分布与花性状分布的重叠，量化“匹配程度”；</li>
+<li>网络层面：把性状作为解释变量预测互作概率（trait-matching 模型），检验同配性。</li>
+</ul>
+<p><strong>应用场景</strong>：农业传粉服务评估、城市绿地与恢复地的传粉功能评价、外来蜂与本土蜂的性状重叠（竞争风险）。</p>
+<p><strong>陷阱</strong>：只测工蜂体型会系统性低估蜂群层面的资源需求；博物馆标本的年代偏差会把“采集偏好”误读为“性状漂移”；花期内的性状-资源匹配是动态的，单次采样无法捕捉。</p>
+<h3 id="s38-16-3-土壤昆虫与地表甲虫">16.3 土壤昆虫与地表甲虫</h3>
+<p>土壤动物是原书作者之一（Berg）的主战场，第 12 章与土壤动物相关的示例密度最高，迁移时可直接借用。</p>
+<p><strong>土壤生活型（life-form）分级</strong>是这一领域的“功能群”传统，也是最有效的性状组合：</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>生活型</th>
+<th>形态特征</th>
+<th>生境位置</th>
+<th>功能角色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>表层型（epigeic）</td>
+<td>体型较大、色素深、附肢与眼发达、体壁骨化强</td>
+<td>凋落物层与地表</td>
+<td>凋落物破碎、被地表捕食者捕食</td>
+</tr>
+<tr>
+<td>半土居型（hemiedaphic）</td>
+<td>中等体型、色素减退、附肢缩短</td>
+<td>凋落物与矿质土交界</td>
+<td>有机质混合</td>
+</tr>
+<tr>
+<td>真土居型（euedaphic）</td>
+<td>体型小、无色素、眼退化、附肢极短</td>
+<td>矿质土层孔隙</td>
+<td>微生物扩散、孔隙网络维持</td>
+</tr>
+</tbody>
+</table></div>
+<p>配套性状：体宽（而非体长）决定可通过的孔隙直径；体表疏水性／蜡质决定抗浸水；跳器（弹器）发育程度指示逃逸策略；口器类型（咀嚼／刺吸／刮食）指示食物来源。</p>
+<p><strong>响应侧</strong>：土壤 pH、有机质含量、C:N、耕作强度、重金属、湿度。土壤动物对重金属与酸化的响应常通过<strong>体表渗透性</strong>与<strong>生活型比例</strong>实现，因此“生活型组成”本身就是极好的群落指标。</p>
+<p><strong>效应侧</strong>：凋落物分解速率（取食速率、碎片化程度）、土壤团聚体形成、微生物群落扩散、碳氮矿化。粪食性甲虫（蜣螂）与白蚁是效应性状研究的最佳模式类群，因为“个体 → 过程”的链条短且可测。</p>
+<p><strong>取样偏差</strong>：Berlese-Tullgren 漏斗、干漏斗、湿漏斗对体型与活动性有强选择；小型真土居类群（体长 &lt; 0.5 mm）抽取效率可能低至百分之几十。<strong>必须报告抽取效率</strong>，否则群落功能结构不可比。</p>
+<h3 id="s39-16-4-水生底栖昆虫">16.4 水生底栖昆虫（水质监测）</h3>
+<p>这一场景原书未展开，但对中文语境下的应用极重要，故补充。</p>
+<ul>
+<li>性状体系：游泳能力、附着方式（匍匐／附着／钻穴／游泳）、呼吸方式（鳃／气管鳃／体表）、摄食功能群（刮食者／集食者／滤食者／捕食者／撕食者）、耐污值、体型、生活史周期、化性；</li>
+<li>响应侧：有机污染、营养盐、流速、底质粒径、溶解氧；</li>
+<li>指标：群落加权耐污值、功能摄食群组成、性状组成的 RLQ 分析；</li>
+<li>优势：性状比分类单元更跨区域可比，适合做跨流域水质评价〔推断，与 Statzner &amp; Bêche 等提出的“生物学性状方法”一致〕。</li>
+</ul>
+<h2 id="s40-17-种内变异与抽样设计-昆虫的特化问题">17 种内变异与抽样设计：昆虫的特化问题</h2>
+<p>原书第 6 章把种内性状变异（ITV）作为独立主题处理，第 11 章处理抽样策略。昆虫在这两点上比植物更棘手：</p>
+<p><strong>变异来源清单</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>来源</th>
+<th>典型幅度</th>
+<th>处理方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>虫态</td>
+<td>幼虫与成虫体型可差 10 倍以上</td>
+<td>性状必须标注虫态；跨界比较只用同一虫态</td>
+</tr>
+<tr>
+<td>性别</td>
+<td>性二型常见（如锹甲、萤火虫、蜂）</td>
+<td>分别计算，或用性二型度作为独立性状</td>
+</tr>
+<tr>
+<td>龄期</td>
+<td>同种幼虫龄期间体型差 2–4 倍</td>
+<td>只测末龄，或按龄期分层</td>
+</tr>
+<tr>
+<td>季节</td>
+<td>温度-体型规则：暖季个体偏小</td>
+<td>固定采样窗口，或把采集日期作为协变量</td>
+</tr>
+<tr>
+<td>翅型多型</td>
+<td>有翅／无翅同种共存</td>
+<td>逐个体记录，不可用物种均值</td>
+</tr>
+<tr>
+<td>食料质量</td>
+<td>寄主植物质量影响体况与发育</td>
+<td>记录寄主，作为随机效应</td>
+</tr>
+<tr>
+<td>地理</td>
+<td>伯格曼趋势（部分地区反向）</td>
+<td>大尺度研究需分区域建模</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>方差分解（原书第 6.3.1 节方法的迁移）</strong></p>
+<p>把总性状方差拆成“样点间 / 物种间 / 物种内个体间”三部分。昆虫研究里通常物种内变异占 20%–60%，若忽略，CWM 的置信区间会被系统性低估，FD 会被高估（把个体变异误读为物种间差异）。实现路径：线性混合模型（<code>lmer(trait ~ 1 + (1|site) + (1|species) + (1|site:species))</code>）后用 <code>performance::icc()</code> 或方差成分比例。</p>
+<p><strong>抽样方案的最低要求</strong>〔推断，基于精度-成本权衡〕</p>
+<ol>
+<li>物种水平：常见种 ≥ 10 个个体，稀有种 ≥ 3 个，并记录 n；</li>
+<li>群落水平：覆盖样点内 ≥ 80% 的个体多度，剩余物种用性状均值插补并做敏感性分析；</li>
+<li>精度目标：CWM 的标准误应小于待检测效应量的 1/3；</li>
+<li>分层：按“样点 × 物种 × 个体”三层抽样，而非随机抓取；</li>
+<li>随机化测量顺序，避免测量者随疲劳产生的系统漂移（测量误差在体长类性状上可占 5%–10%）。</li>
+</ol>
+<h2 id="s41-18-常见陷阱清单">18 常见陷阱清单</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>陷阱</th>
+<th>后果</th>
+<th>规避</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>体型与其他形态性状共线</td>
+<td>聚类退化为体型排序</td>
+<td>残差化／先做 PCA 去体型轴</td>
+</tr>
+<tr>
+<td>2</td>
+<td>用成虫性状代表整个生活史</td>
+<td>功能角色错配（尤其完全变态类）</td>
+<td>标注虫态，必要时分别建矩阵</td>
+</tr>
+<tr>
+<td>3</td>
+<td>诱捕偏差未校正</td>
+<td>CWM 与 FD 系统性偏移</td>
+<td>多方法联用 + 报告效率</td>
+</tr>
+<tr>
+<td>4</td>
+<td>缺失值插补未做敏感性分析</td>
+<td>假信号、假显著</td>
+<td>插补前后结论对照</td>
+</tr>
+<tr>
+<td>5</td>
+<td>FD 指数未对物种数校正</td>
+<td>跨样点比较无效</td>
+<td>SES、稀疏化、Hill 数</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Gower 距离含缺失或分类变量失衡</td>
+<td>距离失真</td>
+<td>完整子集、missMDA、换距离度量</td>
+</tr>
+<tr>
+<td>7</td>
+<td>分类学分辨率不一致（科 vs 种）</td>
+<td>性状赋值粒度混乱</td>
+<td>统一到属或 OTU，并声明</td>
+</tr>
+<tr>
+<td>8</td>
+<td>性状来源混合（文献 + 实测）且未分层</td>
+<td>测量误差被当作生物变异</td>
+<td>来源作为随机效应；分层报告</td>
+</tr>
+<tr>
+<td>9</td>
+<td>时空尺度不匹配（性状测于甲地，结论用于乙地）</td>
+<td>外推失效</td>
+<td>明确性状的尺度适用域</td>
+</tr>
+<tr>
+<td>10</td>
+<td>有相关性无功能机制</td>
+<td>循环论证</td>
+<td>先画因果图，再做统计</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s42-19-资源-数据库-协议与文献线索">19 资源：数据库、协议与文献线索</h2>
+<p><strong>性状数据库（用于文献赋值与大尺度比较）</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>资源</th>
+<th>覆盖</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BETSI</td>
+<td>土壤无脊椎动物（以跳虫为主）的形态与生活史性状</td>
+<td>土壤动物性状赋值</td>
+</tr>
+<tr>
+<td>carabids.org</td>
+<td>步甲形态、食性、生境、扩散性状</td>
+<td>农田甲虫研究的标准来源</td>
+</tr>
+<tr>
+<td>World Spider Trait database</td>
+<td>蜘蛛形态、生活史、行为性状</td>
+<td>天敌功能结构</td>
+</tr>
+<tr>
+<td>freshwaterecology.info</td>
+<td>欧洲淡水生物（含水生昆虫）的生态性状与耐污值</td>
+<td>水质生物评价</td>
+</tr>
+<tr>
+<td>Tachet 淡水无脊椎动物性状体系</td>
+<td>形态、摄食、呼吸、生活史</td>
+<td>底栖昆虫性状编码</td>
+</tr>
+<tr>
+<td>各类蜂类性状汇编</td>
+<td>吻长、体型、巢址、社会性</td>
+<td>传粉功能研究</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>协议</strong></p>
+<ul>
+<li>陆生无脊椎动物功能性状标准化测量协议（Moretti 等，<em>Functional Ecology</em>，2017）——这是与本书第 2 章“性状标准化”直接配套的操作手册，昆虫研究应作为首选引用。</li>
+<li>土壤无脊椎动物性状术语表（Pey 等，<em>PLoS ONE</em>，2014）。</li>
+<li>上述文献均建议核对原文后再引用；本指南只提供线索，不替代原文。</li>
+</ul>
+<p><strong>与本书章节的对应关系</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>昆虫研究任务</th>
+<th>对应原书章节</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>选哪些性状、怎么标准化</td>
+<td>第 2 章</td>
+</tr>
+<tr>
+<td>物种分组／功能群划分</td>
+<td>第 3 章</td>
+</tr>
+<tr>
+<td>环境过滤与分布预测</td>
+<td>第 4 章</td>
+</tr>
+<tr>
+<td>CWM 与功能多样性计算</td>
+<td>第 5 章</td>
+</tr>
+<tr>
+<td>个体变异、虫态与性别差异</td>
+<td>第 6 章</td>
+</tr>
+<tr>
+<td>群落装配与零模型</td>
+<td>第 7 章</td>
+</tr>
+<tr>
+<td>系统发育信号与 PGLS</td>
+<td>第 8 章</td>
+</tr>
+<tr>
+<td>控害／分解等服务的功能效应</td>
+<td>第 9 章</td>
+</tr>
+<tr>
+<td>多营养级（害虫—天敌—寄主植物）</td>
+<td>第 10 章</td>
+</tr>
+<tr>
+<td>采样设计与精度</td>
+<td>第 11 章</td>
+</tr>
+<tr>
+<td>生物监测、农业、恢复生态</td>
+<td>第 12 章</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s43-20-一页速查-昆虫功能性状研究的实施流程">20 一页速查：昆虫功能性状研究的实施流程</h2>
+<ol>
+<li><strong>定问题</strong>：响应型（谁在这里）／效应型（它们做什么）／双型（两者耦合）。</li>
+<li><strong>定单元</strong>：个体？物种？群落？——决定后面所有指标的定义。</li>
+<li><strong>选性状</strong>：5–8 个，覆盖体型、运动、生活史、营养四模块，各模块至少 1 个。</li>
+<li><strong>定协议</strong>：引用标准协议，写明测量起止点与精度。</li>
+<li><strong>抽样</strong>：分层（样点 × 物种 × 个体），记录诱捕方法与效率。</li>
+<li><strong>建矩阵</strong>：物种 × 性状 + 样点 × 物种多度；标注虫态、性别、来源。</li>
+<li><strong>算指标</strong>：CWM（加权方式要声明）+ FD（参数要声明）+ SES（对零模型）。</li>
+<li><strong>连环境</strong>：第四角／RLQ／GLMM，按问题尺度选择。</li>
+<li><strong>验稳健</strong>：插补敏感性、抽样偏差敏感性、分类分辨率敏感性。</li>
+<li><strong>报规范</strong>：性状定义、n、缺失率、软件版本、参数设置。</li>
+</ol>
+<h1 id="s44-附录-A-术语中英对照">附录 A　术语中英对照</h1>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>中文</th>
+<th>English</th>
+<th>所属章节</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>功能性状</td>
+<td>functional trait</td>
+<td>1</td>
+</tr>
+<tr>
+<td>性能性状</td>
+<td>performance trait</td>
+<td>1</td>
+</tr>
+<tr>
+<td>代理性状／功能标记</td>
+<td>proxy trait / functional marker</td>
+<td>1</td>
+</tr>
+<tr>
+<td>响应性状</td>
+<td>response trait</td>
+<td>1、4、9</td>
+</tr>
+<tr>
+<td>效应性状</td>
+<td>effect trait</td>
+<td>1、9</td>
+</tr>
+<tr>
+<td>功能多样性</td>
+<td>functional diversity</td>
+<td>1、5</td>
+</tr>
+<tr>
+<td>群落加权均值</td>
+<td>community-weighted mean (CWM)</td>
+<td>5</td>
+</tr>
+<tr>
+<td>物种×性状矩阵</td>
+<td>species × trait matrix</td>
+<td>3</td>
+</tr>
+<tr>
+<td>功能群／功能型</td>
+<td>functional group / functional type</td>
+<td>3</td>
+</tr>
+<tr>
+<td>功能响应群／效应群</td>
+<td>functional response / effect group</td>
+<td>3</td>
+</tr>
+<tr>
+<td>性状权衡</td>
+<td>trait trade-off</td>
+<td>3</td>
+</tr>
+<tr>
+<td>性状综合征</td>
+<td>trait syndrome</td>
+<td>2、3</td>
+</tr>
+<tr>
+<td>替代设计</td>
+<td>alternative design</td>
+<td>1、3</td>
+</tr>
+<tr>
+<td>C-S-R 三角</td>
+<td>C-S-R triangle</td>
+<td>3</td>
+</tr>
+<tr>
+<td>L-H-S 方案</td>
+<td>L-H-S scheme</td>
+<td>3</td>
+</tr>
+<tr>
+<td>叶经济谱</td>
+<td>leaf economic spectrum</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Gower 距离</td>
+<td>Gower distance</td>
+<td>3</td>
+</tr>
+<tr>
+<td>模糊编码</td>
+<td>fuzzy coding</td>
+<td>2、3</td>
+</tr>
+<tr>
+<td>循环性状</td>
+<td>circular trait</td>
+<td>2、3</td>
+</tr>
+<tr>
+<td>环境梯度</td>
+<td>environmental gradient</td>
+<td>4</td>
+</tr>
+<tr>
+<td>资源／直接／间接梯度</td>
+<td>resource / direct / indirect gradient</td>
+<td>4</td>
+</tr>
+<tr>
+<td>环境过滤</td>
+<td>environmental filtering</td>
+<td>4、7</td>
+</tr>
+<tr>
+<td>扩散限制</td>
+<td>dispersal limitation</td>
+<td>4、7</td>
+</tr>
+<tr>
+<td>基础生态位／实际生态位</td>
+<td>fundamental / realized niche</td>
+<td>4</td>
+</tr>
+<tr>
+<td>同质园实验</td>
+<td>common garden experiment</td>
+<td>4、6</td>
+</tr>
+<tr>
+<td>功能丰富度／均匀度／分歧度</td>
+<td>functional richness / evenness / divergence</td>
+<td>5</td>
+</tr>
+<tr>
+<td>功能冗余</td>
+<td>functional redundancy</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Rao 二次熵</td>
+<td>Rao's quadratic entropy</td>
+<td>5</td>
+</tr>
+<tr>
+<td>平均成对差异度</td>
+<td>mean pairwise dissimilarity (MPD)</td>
+<td>5</td>
+</tr>
+<tr>
+<td>功能离散度</td>
+<td>functional dispersion (FDis)</td>
+<td>5</td>
+</tr>
+<tr>
+<td>种内性状变异</td>
+<td>intraspecific trait variability (ITV)</td>
+<td>6</td>
+</tr>
+<tr>
+<td>反应规范</td>
+<td>reaction norm</td>
+<td>6</td>
+</tr>
+<tr>
+<td>表型可塑性</td>
+<td>phenotypic plasticity</td>
+<td>6</td>
+</tr>
+<tr>
+<td>跨代表型可塑性</td>
+<td>transgenerational plasticity</td>
+<td>6</td>
+</tr>
+<tr>
+<td>种内变异占比</td>
+<td>within-species variance ratio (wITV)</td>
+<td>6、11</td>
+</tr>
+<tr>
+<td>性状概率密度</td>
+<td>trait probability density (TPD)</td>
+<td>6</td>
+</tr>
+<tr>
+<td>装配规则</td>
+<td>assembly rules</td>
+<td>7</td>
+</tr>
+<tr>
+<td>物种库</td>
+<td>species pool</td>
+<td>7</td>
+</tr>
+<tr>
+<td>暗多样性</td>
+<td>dark diversity</td>
+<td>7</td>
+</tr>
+<tr>
+<td>限制相似性</td>
+<td>limiting similarity</td>
+<td>7</td>
+</tr>
+<tr>
+<td>性状置换</td>
+<td>character displacement</td>
+<td>7</td>
+</tr>
+<tr>
+<td>性状收敛／发散</td>
+<td>trait convergence / divergence</td>
+<td>7</td>
+</tr>
+<tr>
+<td>适合度差异／生态位差异</td>
+<td>fitness / niche differences</td>
+<td>7</td>
+</tr>
+<tr>
+<td>负频率依赖</td>
+<td>negative frequency dependence</td>
+<td>7</td>
+</tr>
+<tr>
+<td>标准化效应量</td>
+<td>standardized effect size (SES)</td>
+<td>7</td>
+</tr>
+<tr>
+<td>布朗运动模型</td>
+<td>Brownian motion model</td>
+<td>8</td>
+</tr>
+<tr>
+<td>性状保守性</td>
+<td>trait conservatism</td>
+<td>8</td>
+</tr>
+<tr>
+<td>系统发育信号</td>
+<td>phylogenetic signal</td>
+<td>8</td>
+</tr>
+<tr>
+<td>独立对比</td>
+<td>phylogenetic independent contrasts (PIC)</td>
+<td>8</td>
+</tr>
+<tr>
+<td>系统发育广义最小二乘</td>
+<td>phylogenetic generalized least squares (PGLS)</td>
+<td>8</td>
+</tr>
+<tr>
+<td>共表型距离</td>
+<td>cophenetic distance</td>
+<td>8</td>
+</tr>
+<tr>
+<td>解耦距离</td>
+<td>decoupled distance</td>
+<td>8</td>
+</tr>
+<tr>
+<td>质量比假说／互补假说</td>
+<td>mass ratio / complementarity hypothesis</td>
+<td>9</td>
+</tr>
+<tr>
+<td>选择效应／互补效应</td>
+<td>selection / complementarity effect</td>
+<td>9</td>
+</tr>
+<tr>
+<td>慢—快连续体</td>
+<td>slow–fast continuum</td>
+<td>9</td>
+</tr>
+<tr>
+<td>个体发育生态位转移</td>
+<td>ontogenetic niche shift</td>
+<td>9</td>
+</tr>
+<tr>
+<td>环境响应性状／环境效应性状</td>
+<td>ERT / EET</td>
+<td>10</td>
+</tr>
+<tr>
+<td>营养级效应性状／响应性状</td>
+<td>TET / TRT</td>
+<td>10</td>
+</tr>
+<tr>
+<td>匹配性状／质量性状</td>
+<td>matching / quality trait</td>
+<td>10</td>
+</tr>
+<tr>
+<td>禁用链接</td>
+<td>forbidden link</td>
+<td>10</td>
+</tr>
+<tr>
+<td>准确度／精确度</td>
+<td>accuracy / precision</td>
+<td>11</td>
+</tr>
+<tr>
+<td>物种无关抽样</td>
+<td>taxon-free sampling</td>
+<td>11</td>
+</tr>
+<tr>
+<td>基于自然的解决方案</td>
+<td>nature-based solutions (NbS)</td>
+<td>12</td>
+</tr>
+<tr>
+<td>乘客假说</td>
+<td>passenger hypothesis</td>
+<td>12</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="s45-附录-B-核心指标与公式速查">附录 B　核心指标与公式速查</h1>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>公式</th>
+<th>含义</th>
+<th>使用注意</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>群落加权均值</td>
+<td>CWM = Σ p_i x_i</td>
+<td>随机抽一个个体的最可能性状值；定性性状即该类别的个体比例</td>
+<td>受单个优势种支配；须声明 p_i 的度量口径</td>
+</tr>
+<tr>
+<td>性状方差</td>
+<td>Var = Σ p_i (x_i − CWM)²</td>
+<td>分布第二矩</td>
+<td>有单位；尺度性状的方差随均值增长</td>
+</tr>
+<tr>
+<td>Rao 二次熵</td>
+<td>Q = ΣΣ p_i p_j d_ij</td>
+<td>含多度的性状差异度；d≡1 时退化为 Simpson</td>
+<td>要求 d_ij ∈ [0,1]；对赋值敏感</td>
+</tr>
+<tr>
+<td>平均成对差异度</td>
+<td>MPD = Q / (1 − Σp_i²)</td>
+<td>排除对角线的平均差异</td>
+<td><code>picante::mpd</code> 加权时实际返回 Rao</td>
+</tr>
+<tr>
+<td>功能离散度</td>
+<td>FDis = Σ p_i m_i</td>
+<td>物种到质心的加权平均距离</td>
+<td>单性状时等于标准差</td>
+</tr>
+<tr>
+<td>功能冗余</td>
+<td>(Simpson − Q)/Simpson</td>
+<td>功能重复程度</td>
+<td>与物种丰富度天然强相关</td>
+</tr>
+<tr>
+<td>Rao 等效数</td>
+<td>1/(1 − Q)</td>
+<td>把 Q 换算回“等效物种数”尺度</td>
+<td>β 分解必须换算，否则低估</td>
+</tr>
+<tr>
+<td>β 比例</td>
+<td>(γ − α)×100/γ</td>
+<td>β 占 γ 的百分比</td>
+<td>两个完全不同群落的上限仅 50%</td>
+</tr>
+<tr>
+<td>Gower 距离</td>
+<td>d_ij = |x_i − x_j| / (max − min)</td>
+<td>单性状差异标准化到 0–1</td>
+<td>相关性状会被重复加权；二元性状权重偏高</td>
+</tr>
+<tr>
+<td>标准化效应量</td>
+<td>SES = (I_obs − Ī_sim)/SD(I_sim)</td>
+<td>偏离随机期望的标准差单位数</td>
+<td>|SES|&gt;1.96；须交代零模型约束</td>
+</tr>
+<tr>
+<td>种内变异占比</td>
+<td>wITV = SS_内/(SS_内+SS_外)</td>
+<td>种内方差占总方差比例</td>
+<td>尺度性状应先取对数</td>
+</tr>
+<tr>
+<td>布朗运动方差</td>
+<td>Var(y_t) = σ² t</td>
+<td>差异期望随独立演化时间增大</td>
+<td>只给出分布，不给出“必然相似”</td>
+</tr>
+<tr>
+<td>独立对比</td>
+<td>d = (X₁ − X₂)/√(v₁+v₂)</td>
+<td>姐妹类群差异的标准化</td>
+<td>对比值无法归属到具体物种</td>
+</tr>
+<tr>
+<td>PGLS</td>
+<td>y = Xβ + ε, ε ~ N(0, σ²C)</td>
+<td>以系统发育协方差建模残差</td>
+<td>响应须连续；与 PIC 在 BM 下等价</td>
+</tr>
+<tr>
+<td>净多样性效应</td>
+<td>选择效应 + 互补效应</td>
+<td>混合表现超出单种加权平均的部分</td>
+<td>中性期望受批评，可能高估多样性效应</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="s46-附录-C-书中提及的主要-R-工具索引">附录 C　书中提及的主要 R 工具索引</h1>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>包</th>
+<th>主要函数</th>
+<th>用途</th>
+<th>对应章节</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FD</td>
+<td><code>dbFD</code>、<code>gowdis</code>、<code>functcomp</code></td>
+<td>功能多样性、CWM、Gower 距离</td>
+<td>3、5、9、10</td>
+</tr>
+<tr>
+<td>ade4</td>
+<td><code>dudi.pco</code>、<code>dudi.mix</code>、<code>rlq</code>、<code>fourthcorner</code>、<code>divc</code>、<code>disc</code>、<code>dist.ktab</code>、<code>k.dist.cor</code></td>
+<td>排序、三表耦合、Rao 类计算</td>
+<td>3、4、5、9、10</td>
+</tr>
+<tr>
+<td>vegan</td>
+<td><code>oecosimu</code>、<code>commsim</code>、<code>adonis2</code>、<code>varpart</code>、<code>rda</code>、<code>cca</code></td>
+<td>零模型、多元检验、方差分解、约束排序</td>
+<td>4、5、7、9</td>
+</tr>
+<tr>
+<td>picante</td>
+<td><code>ses.mpd</code>、<code>ses.mntd</code>、<code>phylosignal</code>、<code>pd</code></td>
+<td>群落结构与系统发育信号</td>
+<td>7、8</td>
+</tr>
+<tr>
+<td>ape</td>
+<td><code>cophenetic.phylo</code>、<code>pic</code>、<code>vcv.phylo</code></td>
+<td>树操作、独立对比、协方差矩阵</td>
+<td>8</td>
+</tr>
+<tr>
+<td>caper</td>
+<td><code>pgls</code>、<code>crunch</code>、<code>comparative.data</code></td>
+<td>系统发育回归</td>
+<td>8</td>
+</tr>
+<tr>
+<td>phytools / geiger</td>
+<td><code>phylosig</code>、<code>fitContinuous</code></td>
+<td>K 与 λ、BM/OU/EB 模型比较</td>
+<td>8</td>
+</tr>
+<tr>
+<td>TPD</td>
+<td><code>TPDc</code>、<code>TPDs</code>、<code>Rao</code></td>
+<td>基于性状概率密度的多尺度功能多样性</td>
+<td>6</td>
+</tr>
+<tr>
+<td>traitor</td>
+<td><code>traitor</code></td>
+<td>性状覆盖度诊断与补采建议</td>
+<td>11</td>
+</tr>
+<tr>
+<td>lavaan / piecewiseSEM</td>
+<td><code>sem</code>、<code>psem</code></td>
+<td>响应—效应因果链检验</td>
+<td>9、10</td>
+</tr>
+<tr>
+<td>bipartite</td>
+<td><code>nestedness</code>、<code>computeModules</code></td>
+<td>互作网络结构</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<h1 id="s47-附-文献线索与核查说明">附：文献线索与核查说明</h1>
+<p>本译本在正文中保留了原书引用的关键文献（作者+年份），以便回溯。需要说明三点：</p>
+<ol>
+<li><strong>未逐条核对</strong>。原始 PDF 的参考文献表位于 pp. 250–291，本次未逐条比对正文引用与文献表，个别年份或作者拼写可能存在偏差，正式引用前请核对原文。</li>
+<li><strong>优先核对这几条</strong>（对昆虫研究最关键）：无脊椎动物性状测量协议（Moretti 等，<em>Functional Ecology</em>，2017）、陆生节肢动物性状生态学综述（Wong 等，<em>Biological Reviews</em>，2019）、土壤无脊椎动物性状术语（Pey 等，<em>PLoS ONE</em>，2014）、步甲性状数据库（carabids.org）、淡水生物性状库（freshwaterecology.info）。</li>
+<li><strong>配套 R 材料</strong>。原书为几乎每章配了独立的 R 教材（R material Ch1–Ch12），存放于西班牙国家研究理事会（CSIC）数字仓储，检索标题“Trait-based ecology tools in R”可获取。本译本未复制这些代码，只在方法小节注明其用途；第 15 节的示例代码为依据书中方法自行编写的等价实现。</li>
+</ol>
+<footer>本册为中文梗概精译与迁移指南，非逐字全译。原文著作权归原作者及 Cambridge University Press 所有，引用请以原著为准。</footer>
+</main>
+</div>
+</body>
+</html>
